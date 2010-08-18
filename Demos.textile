@@ -1,5 +1,6 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
+* *Cristina Andrade Shiatsu*  "cufon for headings":http://cristinandrade.com
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *bed buzz* "using cufón for nav and headings":http://www.bed-buzz.com
 * *bedmgmt* "using cufón for nav and headings":http://www.bedmgmt.com
