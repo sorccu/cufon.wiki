@@ -58,7 +58,8 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *TwoFoot Creative* "using cufón for headings":http://twofootcreative.com/
 * *Viva España* "cufon for headings and some intro text":http://vivaespana.antpaw.org
 * *Wina&Sery* "using cufón for headlines and naviation":http://www.winaisery.pl/
-* *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
+* *Zendesk* "using cufón for headings":http://www.zendesk.com
 * *Zack Herrera Photo* "using cufón for headings, navigation and small amounts of dynamic text":http://www.zackherreraphoto.com
+* *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
 * *4b8 url shortener* "cufon used in headlines and links":http://4b8.de
 * *Webservice* "cufon used in headlines, links and some":http://webservices.ge
