@@ -9,9 +9,9 @@ And now, after nearly a year of planning and research we believe that these requ
 
 h2. So, how does it work?
 
-Cufón consists of two individual parts - a font generator, which converts fonts to a proprietary format and a rendering engine written in JavaScript.
+Cufón consists of two individual parts - a "font generator":generator, which converts fonts to a proprietary format and a rendering engine written in JavaScript.
 
-In reality the generator is little more than a web-based interface to "FontForge":fontforge. First, the generator builds a custom "FontForge script":fontforgescript based on user input and then runs it, saving the result as an SVG font. The SVG font is then parsed and SVG paths are converted to VML paths. This is a crucial step in achieving stellar performance in Internet Explorer, as it supports VML natively. The resulting document is then converted into JavaScript/JSON. This has numerous advantages:
+In reality the generator is little more than a web-based interface to "FontForge":fontforge. First, the generator builds a custom "FontForge script":fontforgescript based on user input and then runs it, saving the result as an SVG font. The SVG font is then parsed and SVG paths are converted to VML paths. This is a crucial step in achieving stellar performance in Internet Explorer, as it supports VML natively. The resulting document is then converted into JSON with a mix of functional JavaScript. This has numerous advantages:
 
 # To include a font, you only need to load it with the standard @<script>@ tag as any other JavaScript file and it will be registered automatically
 # There is no need to manually parse the file on client-side again
@@ -29,3 +29,4 @@ Inline SVG was also considered but quickly turned down due to it being surprisin
 [fontforgescript]http://fontforge.sourceforge.net/scripting-tutorial.html
 [html5]http://www.whatwg.org/specs/web-apps/current-work/
 [canvas]http://www.whatwg.org/specs/web-apps/current-work/#the-canvas-element
+[generator]http://cufon.shoqolate.com/generate/
