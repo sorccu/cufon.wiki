@@ -1,5 +1,4 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
-* *Patrick DeVivo* "using cufón for headings":http://patrickdevivo.com
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
 * *atoxi* "using cufón for body :)":http://www.atoxi.com
@@ -46,6 +45,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Original Travel* "using cufón for headings":http://originaltravel.co.uk/
 * *Oturia Web Design* "using cufón for headings":http://oturia.com/
 * *paukr* "using cufón for titles and main navigation":http://www.paukr.de
+* *Patrick DeVivo* "using cufón for headings":http://patrickdevivo.com
 * *Pizzeria Soprano* "using cufón for headings, and important text areas":http://soprano.lublin.pl by "Devoth Design":http://www.devoth.com
 * *PokerString.com* "cufónized logo, menus and post titles":http://pokerstring.com
 * *Rakie and Jake* "using cufón for nav and headings":http://www.rakieandjake.com/
