@@ -32,7 +32,7 @@ The colors go from top to bottom, which means that in this case the top would be
 });</code>
 </pre>
 
-This would result in a gradient that goes from red to white to green to black, with even stops. To speficy stops, use the following syntax:
+This would result in a gradient that goes from red to white to green to black, with even stops. To specify stops, use the following syntax:
 
 <pre>
 <code>Cufon.replace('h1', {
