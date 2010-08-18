@@ -54,3 +54,30 @@ Delays can be caused by many things. The most common cross-browser delay causing
 h3. Solution
 
 Either use @Cufon.now()@ (see [[API]]) or temporarily hide everything you're going to replace (see "Styling":http://wiki.github.com/sorccu/cufon/styling#jump-special-cases). @Cufon.now()@ alone might not work in all cases.
+
+h2(#faq-6). #6) My font file is quite large. Can I run the generator offline?
+
+h3. Solution
+
+You can run the generator offline or on your own server. Please note that these instructions are meant for advanced users only, if you have trouble understanding them this may not be for you. The instructions apply to OS X and *nix only, it is extremely difficult to install the generator on a Windows machine (but it may be doable via "Cygwin":http://www.cygwin.com/ if you have enough time on your hands).
+
+First of all, you'll need "Git":http://git-scm.com/, "PHP":http://php.net/ and "FontForge":http://fontforge.sourceforge.net/. On OS X you'll probably have to use "MacPorts":http://www.macports.org/ to install PHP.
+
+After you've got everything installed, simply fire up your terminal and issue the following commands:
+
+<pre><code>git clone git://github.com/sorccu/cufon.git cufon
+cd cufon/generate
+php convert.php -u "U+??" /Path/To/Font.TTF 1> MyFont.font.js
+</code></pre>
+
+On OS X, the last command should be:
+
+<pre><code>php convert.php --fontforge /Applications/FontForge.app/Contents/MacOS/FontForge -u "U+??" /Path/To/Font.TTF 1> MyFont.font.js
+</code></pre>
+
+Assuming you used the official FontForge binary, of course. MacPorts may use a different name for PHP, such as "php5" or "php5-cli". You'll want to use the CLI version if multiple versions are offered.
+
+If everything went fine, you should now have a valid Cufón font in your hands. For help, try:
+
+<pre><code>php convert.php --help
+</code></pre>
