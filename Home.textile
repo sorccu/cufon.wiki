@@ -1,4 +1,4 @@
-Welcome to the cufón wiki!
+*Important:* As of December 13th 2008 the project is now known as Textendr. This was necessary in order to not be confused with The Computer UFO Network (CUFON). The JavaScript API remains fully backwards-compatible and is a drop-in replacement, should you at some point wish to update to a newer version. You do *NOT* have to regenerate any fonts.
 
 h2. Table of contents
 
