@@ -7,7 +7,7 @@ h3. Generator
 h3. Rendering
 
 * *All browsers:* @text-align: right@ and @justify@ may leave an unwanted gap, the size of one space character, to the right side of the text if the text spans over multiple lines.
-* *Internet Explorer:* should you not call @Textendr.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
+* *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
 * *Firefox 2:* You must use a strict "doctype":http://www.w3.org/QA/2002/04/valid-dtd-list.html or things will fail.
 * *All browsers:* @line-height@ does not work as expected under non-strict doctypes.
 
