@@ -1,0 +1,75 @@
+The Cufón API is simple yet powerful. We aim to keep it 100% backwards-compatible to make updating as painless as possible; just replace your old cufon-yui.js with a new one and you're good to go.
+
+All API methods return the Cufon object, which means that it's possible to chain them. For example, the following is completely legal:
+
+<pre><code>Cufon('h1')('h2').now();</code></pre>
+
+h2. @Cufon.now()@
+
+Tells Cufón that the DOM is ready and it's OK to start replacing stuff. Needed for Internet Explorer, otherwise there will likely be a short delay before Cufón does its thing. Applies to other browsers as well in case you've got any external scripts in the @<body>@ of the document.
+
+Should be placed at the bottom of the HTML document, usually right before the closing @</body>@ tag. If you've got external scripts (such as Google Analytics) already there, @Cufon.now()@ should go before them.
+
+h4. Using @Cufon.now()@ with Google Analytics
+
+<pre><code>
+		<script type="text/javascript"> Cufon.now(); </script>
+
+		<script type="text/javascript">
+		var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+		document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+		</script>
+
+		<script type="text/javascript">
+		try {
+		var pageTracker = _gat._getTracker("your-analytics-code");
+		pageTracker._trackPageview();
+		} catch(err) {}</script>
+
+	</body>
+</html>
+</code></pre>
+
+h2. @Cufon.refresh()@
+
+Repeats all @Cufon.replace()@ calls. Useful if you've got Ajax content that needs Cufón, or if text size has changed.
+
+h4. Replacing Ajax content with MooTools
+
+<pre><code>$('id').set('load', { onSuccess: Cufon.refresh }).load('/feed');
+</code></pre>
+
+h4. Replacing Ajax content with jQuery
+
+<pre><code>$('selector').load('/feed', Cufon.refresh);
+</code></pre>
+
+h2. @Cufon.replace(selector[, options])@
+
+Well, does the obvious. Also, calling @Cufon()@ is equivalent to using @Cufon.replace()@, e.g. @Cufon('h1')@ is the same as @Cufon.replace('h1')@.
+
+@selector@ can be either a CSS selector (assuming you've loaded a compatible selector engine), an element or a collection of elements. 
+
+@options@ is a normal JavaScript object containing special instructions for Cufón. Optional, see below for more information.
+
+h3. Options
+
+Just a sec!
+
+h2. @Cufon.set(option, value)@
+
+Sets a default value for an option. For example, you might want to do the following:
+
+<pre><code>
+Cufon.set('fontFamily', 'Nifty Font');
+
+Cufon.replace('#welcome');
+Cufon.replace('#sidebar h2');
+Cufon.replace('#content .title');
+
+Cufon.set('fontFamily', 'Another Nice Font');
+
+Cufon.replace('h4');
+Cufon.replace('.quote');
+Cufon.replace('#message');
+</code></pre>
