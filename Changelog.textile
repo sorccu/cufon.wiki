@@ -1,4 +1,4 @@
-h2. 1.02 <small>(in development)</small>
+h2. 1.02 <small>(Aug 5 2009)</small>
 
 [NEW] New CSS class: @cufon-ready@. Added to the root element right before the magic happens.
 [FIXED] Cufónized elements are now recognized more reliably.
