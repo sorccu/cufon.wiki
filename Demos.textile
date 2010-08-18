@@ -2,3 +2,4 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 
 * *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
+* *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
