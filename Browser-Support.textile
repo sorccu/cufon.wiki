@@ -13,4 +13,4 @@ fn1. rgba() values are not supported in Firefox 1.5
 h2. Support for the following browsers is planned:
 
 * Internet Explorer 5.5 - untested
-* Safari 2 - does not work
+* Safari 2 - does not work, fails silently.
