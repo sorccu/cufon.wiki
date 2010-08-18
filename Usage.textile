@@ -48,7 +48,7 @@ In order to avoid unnecessary duplication cufón does not come bundled with a se
 
 h2. Step 4 - Making Internet Explorer behave
 
-Unfortunately one problem remains with Internet Explorer. In most cases, there is a short but visible delay before the text is replaced. You can avoid this issue by inserting the following snippet right before the closing @</body>@ tag (or before any external scripts, such as Google Analytics):
+Unfortunately one problem remains with Internet Explorer. In most cases, there is a short but visible delay before the text is replaced. You can avoid this issue by inserting the following snippet right before the closing @</body>@ tag (or before any external scripts such as Google Analytics):
 
 <pre>
 <script type="text/javascript"> Cufon.now(); </script>
