@@ -38,9 +38,9 @@ __For the purposes of this example you may ignore everything that is not contain
 
 So what exactly happens here?
 
-First, on line 5, we include the "YUI compressed":http://developer.yahoo.com/yui/compressor/ version of cufón that you should always use. 
+First, we include the "YUI compressed":http://developer.yahoo.com/yui/compressor/ version of cufón that you should always use. 
 
-Then, on line 6, we include the font that we converted in Step 2. Nothing special here, you include it just like you would any other JavaScript file. So far so good.
+Then we include the font that we converted in Step 2. Nothing special here, you include it just like you would any other JavaScript file. So far so good.
 
 Then we get to the magic part. We want to replace all @<h1>@ elements in the document. And that's exactly what the tell cufón to do, with @Cufon.replace('h1')@. Nothing else is needed, cufón will use the CSS associated with the elements and determine what to do.
 
@@ -48,10 +48,10 @@ __Tip: Using a JavaScript framework, such as jQuery, MooTools or Prototype? Grea
 
 h2. Step 4 - Making Internet Explorer behave
 
-Unfortunately one problem remains with Internet Explorer. In most cases, there is a short but visible delay before the text is replaced. You can avoid this issue by inserting the following snippet right before the closing @</body>@ tag:
+Unfortunately one problem remains with Internet Explorer. In most cases, there is a short but visible delay before the text is replaced. You can avoid this issue by inserting the following snippet right before the closing @</body>@ tag (or before any external scripts, such as Google Analytics):
 
 <pre>
-<script type="text/javascript"> Cufon.DOM.ready(); </script>
+<script type="text/javascript"> Cufon.now(); </script>
 </pre>
 
 And the delay is gone.
