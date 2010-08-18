@@ -50,18 +50,52 @@ Well, does the obvious. Also, calling @Cufon()@ is equivalent to using @Cufon.re
 
 @selector@ can be either a CSS selector (assuming you've loaded a compatible selector engine), an element or a collection of elements. 
 
-@options@ is a normal JavaScript object containing special instructions for Cufón. Optional, see below for more information.
+h4. Using Cufon.replace() with CSS selectors
+
+<pre><code>Cufon.replace('#message');
+Cufon.replace('h2');
+Cufon.replace('#content > h3');
+</code></pre>
+
+h4. Using Cufon.replace() with DOM methods (assumes that the DOM is ready)
+
+<pre><code>Cufon.replace(document.getElementsByTagName('h2'));</code></pre>
 
 h3. Options
 
-Just a sec!
+@options@ is a JavaScript object containing special instructions for Cufón. The options are listed below.
+
+|_. Option |_. Description |_. Possible values |_. Default value |
+|_. color | The color of the text. Defined in CSS, unless you're using gradients (see [[Styling]] for more information). | 'red', '#f62315', .. | __Defined in CSS__ |
+|_. fontFamily | The name of the font you'd like to use. Defaults to the name of the font that was loaded last (e.g. last @<script>@). | __Name of any loaded font__ | __The name of the last font__ |
+|_. fontSize | The size of the font. Defined in CSS, *you should not touch this value*. Only use pixel values if you do. | '14px', '24px', '72px', .. | __Defined in CSS__ |
+|_. fontStyle | The style of the font. Defined in CSS, the best match is chosen by default. | 'normal', 'italic', 'oblique' | __Defined in CSS__ |
+|_. fontWeight | The weight of the font. Defined in CSS. The best match is chosen by default. You might have to adjust this value for rarer weights if you're using multiple variants of a font. | 100-900, 'normal', 'bold' | __Defined in CSS__ |
+|_. hover | Whether or not :hover is enabled. For performance reasons it's disabled by default. | true, false | *false* |
+|_. hoverables | Defines which elements :hover is used with. Defaults to links only as IE6 can't handle anything else. | <nobr>{ tag: true, .. }</nobr> | *<nobr>{ a: true }</nobr>* |
+|_. letterSpacing | The space between letters, in addition to kerning (if enabled). Defined in CSS. | '-1px', .. | __Defined in CSS__ |
+|_. selector | The selector engine to use. Defaults to the selector engine of whatever framework you're using, or @document.getElementsByTagName@ otherwise. | __JavaScript function__ | __Provided by the JS framework__ |
+|_. separate | How to separate pieces of text. By default each word is considered a unit of its own, which works well with multi-line text. 'none' is only suitable for single lines of text. | 'words', 'none' or 'characters' | *'words'* |
+|_. textShadow | Renders text shadows. See [[Styling]] for examples. Can be defined in CSS but many browsers do not support it. | '1px 1px #000', .. | *'none'* |
+|_. textTransform | How to transform the text. Defined in CSS. Note: 'capitalize' is not supported yet! | 'uppercase', 'lowercase', 'none' | __Defined in CSS__ |
+
+h4. Using options with @Cufon.replace()@
+
+<pre><code>Cufon.replace('h1', {
+	color: '-linear-gradient(white, black)',
+	fontFamily: 'Scriptina',
+	textShadow: '1px 1px rgba(0, 0, 0, 0.2)'
+});
+Cufon.replace('#nav a', {
+	hover: true
+});
+</code></pre>
 
 h2. @Cufon.set(option, value)@
 
-Sets a default value for an option. For example, you might want to do the following:
+Sets the default value for an option. For example, you might want to do the following:
 
-<pre><code>
-Cufon.set('fontFamily', 'Nifty Font');
+<pre><code>Cufon.set('fontFamily', 'Nifty Font');
 
 Cufon.replace('#welcome');
 Cufon.replace('#sidebar h2');
