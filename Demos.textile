@@ -15,6 +15,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Cristian Grossi Illustrator* "Italian artist, replace portfolio headings and intro text":http://www.crixtian.it
 * *Cristina Andrade Shiatsu*  "cufon for headings":http://cristinandrade.com
 * *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
+* *Cute Bingo* "using cufón for navigation":http://www.cutebingo.co.uk/
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
 * *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
