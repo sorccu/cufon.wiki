@@ -3,6 +3,7 @@ h2. Table of contents
 * [[About]] - what is it and how does it work?
 * [[Browser support]] - where can I use it?
 * [[Usage]] - how to use?
+* [[API]] - the complete guide
 * [[Styling]] - special cases and gotchas
 * [[Known bugs and issues]] - problems? see here first.
 * [[Trouble with font files]] - can't convert a file? try these instructions.
