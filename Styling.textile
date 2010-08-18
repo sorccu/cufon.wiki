@@ -117,7 +117,7 @@ h3. @word-spacing@ <small>(since: 1.04)</small>
 
 Word-spacing was not supported until version 1.04.
 
-h2. @:hover@
+h2. :hover
 
 For performance reasons @:hover@ is not enabled by default, which means that you'll have to enable it separately for elements that need it. You can do this with:
 
