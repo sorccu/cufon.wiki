@@ -2,6 +2,7 @@ h2. 1.04 <small>(in development)</small>
 
 [NEW] New option: autoDetect. Allows you to specify font-family in your CSS instead of using the fontFamily option. Does NOT work in Opera, disabled by default.
 [NEW] Added YUI (2.7) selector support.
+[NEW] Added support for word-spacing.
 [FIXED] Using a restricted font in a non-whitelisted domain no longer causes text to completely disappear, the custom font just won't show up (i.e. nothing is done). Fixes potential issues with Google translate, Babelfish etc.
 [FIXED] Font-weight was calculated incorrectly in some cases. Not anymore.
 [REMOVED] Removed the experimental (undocumented) canvas-only enableTextDecoration option. Proper support for text-decoration will be added later.
