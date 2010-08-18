@@ -6,6 +6,15 @@ h2. Table of contents
 * [[API]] - the complete guide
 * [[Styling]] - special cases and gotchas
 * [[Known bugs and issues]] - problems? see here first.
+* "Issue tracker":http://github.com/sorccu/cufon/issues - found a bug? report it here.
 * [[Trouble with font files]] - can't convert a file? try these instructions.
 * [[Links]] - related projects
 * [[Demos]] - sites using cufón and examples submitted by our users
+
+h2. Want to help?
+
+Have you implemented a new feature or fixed a bug? Use a "pull request":http://github.com/guides/pull-requests to let us know! We accept patches as long as they're useful and conform to our standards.
+
+Looking for other ways to support the project? Consider a donation:
+
+<a href='http://www.pledgie.com/campaigns/3717'><img alt='Click here to lend your support to: cufon and make a donation at www.pledgie.com !' src='http://www.pledgie.com/campaigns/3717.png?skin_name=chrome' border='0' /></a>
