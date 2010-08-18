@@ -85,4 +85,4 @@ If not specified, cufón will use the font that was loaded last (in this case it
 
 h3. Notes
 
-For simplicity, all examples use the HTML4 strict "doctype":http://www.w3.org/QA/2002/04/valid-dtd-list.html instead of an XHTML doctype. -You may use any doctype you want as long as it doesn't trigger "Quirks mode":http://www.quirksmode.org/css/quirksmode.html. While cufón may work just fine in Quirks Mode, we are not sacrificing any development time for it.- You must use a strict doctype in order make cufón work properly in Firefox 2. This limitation will be removed soon.
+For simplicity, all examples use the HTML4 strict "doctype":http://www.w3.org/QA/2002/04/valid-dtd-list.html instead of an XHTML doctype. You may use any doctype you want as long as it doesn't trigger "Quirks mode":http://www.quirksmode.org/css/quirksmode.html. While cufón may work just fine in Quirks Mode, we are not sacrificing any development time for it.
