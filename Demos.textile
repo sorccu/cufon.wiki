@@ -18,5 +18,5 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Ross Malpass* "using cufón for headings":http://rossmalpass.co.uk
 * *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
 * *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
-* *SOUND Phuket* "using cufón for nav and headings. line-height issues fixed with css and jQuery":http://www.soundphuket.com
+* *SOUND Phuket* "using cufón for nav and headings":http://www.soundphuket.com
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
