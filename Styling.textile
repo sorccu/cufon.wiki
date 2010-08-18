@@ -16,6 +16,18 @@ For reasons unknown to mankind, Internet Explorer, by default, reports the font-
 
 and the issue is no more.
 
+h3. @font-weight@
+
+Internet Explorer and Opera, by default, use @font-weight: bold@ for @<strong>@ and @<b>@. Gecko- and WebKit-based browsers use @font-weight: bolder@. In reality you probably don't have to care about this at all, but if you're using many different variations of a font with different font-weights this may be an issue. If so, you might want to add the following to your stylesheet to get more consistent results:
+
+<pre>
+<code>strong, b {
+	font-weight: bold;
+}</code>
+</pre>
+
+Unfortunately you cannot use @bolder@, as Internet Explorer will just increase the existing value of @bold@ instead of overriding it.
+
 h3. @line-height@
 
 If your text spans multiple rows and you want equal "line-height":http://www.w3.org/TR/CSS21/visudet.html#propdef-line-height in every supported browser, you must use a value other than "normal" (which is the initial value). The same is true even for regular text, but it is easy to think that cufón might be at fault.
