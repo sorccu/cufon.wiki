@@ -2,7 +2,6 @@ h2. Known bugs
 
 h3. Generator
 
-* As of yet the generator does not give any useful error messages. Sorry! But until we come up with something, there is an easy way to tell what went wrong. If upon generation you are redirected back to the original page, it is likely that you did not check the EULA and/or Terms checkbox. You must accept both in order to use the generator. And if you get a blank page, you were likely trying to upload a font that isn't currently supported, or the file was too large (the limit is about 5 megabytes). At the moment we only support TTF, OTF and PFB fonts.
 * Certain glyphs in some fonts cannot be selected without including all glyphs. It seems that this may be a bug in FontForge itself. We are looking for a workaround.
 
 h3. Rendering
