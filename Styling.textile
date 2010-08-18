@@ -90,9 +90,16 @@ Values lower than 1.2 (which is usually the default) behave as if @line-height: 
 |_. Opera 9.5+ | %{color:green}works% | %{color:green}works% | %{color:red}no effect% | %{color:red}no effect% |
 |_. Chrome 1.0+ | %{color:green}works% | %{color:green}works% | %{color:red}no effect% | %{color:red}no effect% |
 
-h3. @opacity@
+h3. @opacity@ <small>(also applies to all kinds of fades)</small>
 
-Internet Explorer requires the element to be positioned (e.g. @position: relative@). Otherwise @opacity@ will have no effect on replaced text. __Note: might not work in Internet Explorer 8, we're looking for another workaround.__
+Internet Explorer requires the element to be positioned. @Position: relative@ will work just fine and should have no effect on your layout. If @position@ is "static" (the default), @opacity@ will have no effect on replaced text. For Internet Explorer 8, the element also needs a @z-index@ value other than "auto" (which is the default). So, this is the minimum code required to make @opacity@ work properly:
+
+<pre>
+<code>selector {
+	position: relative;
+	z-index: 1;
+}</code>
+</pre>
 
 h3. @overflow@
 
