@@ -44,3 +44,4 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *mitredata* "using cufón for main navigation":http://www.mitredata.co.uk
 * *ServiceCut* "using cufón for headings, navigation and quotes":http://servicecut.nl
 * *Netsi1964* "Embeding custom fonts - Is it easy? Lets test 'cufón'":http://www.netsi.dk/showcases/cufon.html
+* *Lustige Streiche* "using cufón for headlines and links":http://www.lustige-streiche.de
