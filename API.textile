@@ -84,10 +84,11 @@ h3. Options
 |_. color | The color of the text. Defined in CSS, unless you're using gradients (see [[Styling]] for more information). | 'red', '#f62315', .. | __Defined in CSS__ |
 |_. fontFamily | The name of the font you'd like to use. Defaults to the name of the font that was loaded last (e.g. last @<script>@). | __Name of any loaded font__ | __The name of the last font__ |
 |_. fontSize | The size of the font. Defined in CSS, *you should not touch this value*. Only use pixel values if you do. | '14px', '24px', '72px', .. | __Defined in CSS__ |
-|_. fontStretch | CSS3, cannot be defined in CSS. Goes against the specs by stretching the original font instead of choosing a suitable stretched variant. See "all possible values":http://www.w3.org/TR/css3-fonts/#font-stretch0 and "what they map to":http://msdn.microsoft.com/en-us/library/system.windows.fontstretches.aspx. | 160%, condensed, semi-expanded, .. | normal |
+|_. fontStretch | CSS3, cannot be defined in CSS. Goes against the specs by stretching the original font instead of choosing a suitable stretched variant. See "all possible values":http://www.w3.org/TR/css3-fonts/#font-stretch0 and "what they map to":http://msdn.microsoft.com/en-us/library/system.windows.fontstretches.aspx. | '160%', 'condensed', 'semi-expanded', .. | *'normal'* |
 |_. fontStyle | The style of the font. Defined in CSS, the best match is chosen by default. | 'normal', 'italic', 'oblique' | __Defined in CSS__ |
 |_. fontWeight | The weight of the font. Defined in CSS. The best match is chosen by default. You might have to adjust this value for rarer weights if you're using multiple variants of a font. | 100-900, 'normal', 'bold' | __Defined in CSS__ |
-|_. hover | Whether or not :hover is enabled. For performance reasons it's disabled by default. | true, false | *false* |
+|_. forceHitArea | Fixes hit area for mouse events in Internet Explorer. Enabling hover also enabled this option. | true, false | *false* |
+|_. hover | Whether or not :hover is enabled. For performance reasons this option disabled by default. | true, false | *false* |
 |_. hoverables | Defines which elements :hover is used with. Defaults to links only as IE6 can't handle anything else. | <nobr>{ tag: true, .. }</nobr> | *<nobr>{ a: true }</nobr>* |
 |_. letterSpacing | The space between letters, in addition to kerning (if enabled). Defined in CSS. | '-1px', .. | __Defined in CSS__ |
 |_. selector | The selector engine to use. Defaults to the selector engine of whatever framework you're using, or @document.getElementsByTagName@ otherwise. | __JavaScript function__ | __Provided by the JS framework__ |
