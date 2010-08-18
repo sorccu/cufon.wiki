@@ -95,7 +95,7 @@ h3. Options
 |_. fontStyle | The style of the font. Defined in CSS, the best match is chosen by default. | 'normal', 'italic', 'oblique' | __Defined in CSS__ |
 |_. fontWeight | The weight of the font. Defined in CSS. The best match is chosen by default. You might have to adjust this value for rarer weights if you're using multiple variants of a font. | 100-900, 'normal', 'bold' | __Defined in CSS__ |
 |_. forceHitArea | Fixes hit area for mouse events in Internet Explorer. Enabling hover also enabled this option. | true, false | *false* |
-|_. hover | Whether or not :hover is enabled. For performance reasons this option disabled by default. | true, false | *false* |
+|_. hover | Whether or not :hover is enabled. For performance reasons this option disabled by default. If an Object, :hover will be enabled and the values of the object will override normal options on :hover. See below for an example. | true, false, Object | *false* |
 |_. hoverables | Defines which elements :hover is used with. Defaults to links only as IE6 can't handle anything else. | <nobr>{ tag: true, .. }</nobr> | *<nobr>{ a: true }</nobr>* |
 |_. letterSpacing | The space between letters, in addition to kerning (if enabled). Defined in CSS. | '-1px', .. | __Defined in CSS__ |
 |_. selector | The selector engine to use. Defaults to the selector engine of whatever framework you're using, or @document.getElementsByTagName@ otherwise. | __JavaScript function__ | __Provided by the JS framework__ |
@@ -112,6 +112,13 @@ h4. Using options with @Cufon.replace()@
 });
 Cufon.replace('#nav a', {
 	hover: true
+});
+Cufon('#content h2', {
+	color: '-linear-gradient(#b7dded, 0.2=#70ceef, 0.5=#20b4e2, #b1dbeb)',
+	hover: {
+		textShadow: '2px 2px red',
+		color: '-linear-gradient(black, white)'
+	}
 });
 </code></pre>
 
