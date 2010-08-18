@@ -5,3 +5,4 @@ h2. Table of contents
 * [[Usage]] - how to use?
 * [[Styling]] - special cases and gotchas
 * [[Known bugs and issues]] - problems? see here first.
+* [[Links]] - related projects
