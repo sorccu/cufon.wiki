@@ -18,6 +18,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
 * *Rakie and Jake* "using cufón for nav and headings":http://www.rakieandjake.com/
 * *Ross Malpass* "using cufón for headings":http://rossmalpass.co.uk
+* *Schulkraft* "using cufón for nav and footer":http://www.schulkraft.ch/
 * *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
 * *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
 * *SOUND Phuket* "using cufón for nav and headings":http://www.soundphuket.com
