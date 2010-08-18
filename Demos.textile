@@ -1,6 +1,5 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
-* *stylish coats for women* "cufon used for navigation and for some titles":http://www.rimada.lt
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
 * *ausujet* "using cufón for headings and nav":http://ausujet.com/
@@ -31,27 +30,28 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
 * *Linklist*: "linkli.st":http://linkli.st
 * *LuckyNY* "using cufón on top of Flash":http://www.luckyny.com/
+* *Lustige Streiche* "using cufón for headlines and links":http://www.lustige-streiche.de
 * *Mark Wickens's blog* "using cufón to display characters from APL - mathematically oriented programming language":http://blog.wickensonline.co.uk
 * *MBE* "using cufón for titles (h1 and h2) - very simple and common example":http://www.mbe.ro/
+* *meowsk* "using cufón for headlines and nav":http://www.meowsk.com
+* *mitredata* "using cufón for main navigation":http://www.mitredata.co.uk
 * *Mountain America Jerky* "using cufón for almost all the text on the site!":http://www.mountainamericajerky.com  by "Katz Web Services, Inc.":http://www.katzwebservices.com
+* *Netsi1964* "Embeding custom fonts - Is it easy? Lets test 'cufón'":http://www.netsi.dk/showcases/cufon.html
 * *Original Travel* "using cufón for headings":http://originaltravel.co.uk/
+* *paukr* "using cufón for titles and main navigation":http://www.paukr.de
 * *PokerString.com* "cufónized logo, menus and post titles":http://pokerstring.com
 * *Rakie and Jake* "using cufón for nav and headings":http://www.rakieandjake.com/
 * *Ross Malpass* "using cufón for headings":http://rossmalpass.co.uk
+* *ServiceCut* "using cufón for headings, navigation and quotes":http://servicecut.nl
 * *Shea Media* "using cufón for headings and nav":http://www.sheamediaco.com/
 * *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
 * *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
 * *SOUND Phuket* "using cufón for nav and headings, cufón is reapplied when Calendar refreshes (ajax)":http://www.soundphuket.com
 * *Silver Empire* "using cufón for headings  and text":http://www.thesilverempire.com
+* *stylish coats for women* "cufon used for navigation and for some titles":http://www.rimada.lt
 * *TwoFoot Creative* "using cufón for headings":http://twofootcreative.com/
 * *Viva España* "cufon for headings and some intro text":http://vivaespana.antpaw.org
 * *Wina&Sery* "using cufón for headlines and naviation":http://www.winaisery.pl/
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
 * *Zack Herrera Photo* "using cufón for headings, navigation and small amounts of dynamic text":http://www.zackherreraphoto.com
-* *paukr* "using cufón for titles and main navigation":http://www.paukr.de
-* *mitredata* "using cufón for main navigation":http://www.mitredata.co.uk
-* *ServiceCut* "using cufón for headings, navigation and quotes":http://servicecut.nl
-* *Netsi1964* "Embeding custom fonts - Is it easy? Lets test 'cufón'":http://www.netsi.dk/showcases/cufon.html
-* *Lustige Streiche* "using cufón for headlines and links":http://www.lustige-streiche.de
-* *meowsk* "using cufón for headlines and nav":http://www.meowsk.com
 * *4b8 url shortener* "cufon used in headlines and links":http://4b8.de
