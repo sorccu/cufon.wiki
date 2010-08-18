@@ -1,4 +1,4 @@
 Welcome to the cufón wiki!
 
-* [[About]] - find out how cufón works
+* [[About]] - what is it and how does it work?
 * [[Browser support]] - where can I use it?
