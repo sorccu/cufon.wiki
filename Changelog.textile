@@ -9,6 +9,8 @@ h2. 1.10 <small>(in development)</small>
 [FIXED] Zero-width characters are now rendered like they should be (no gap).
 [FIXED] Zero-width characters no longer affect letter/word-spacing.
 [FIXED] Enabled copy/paste in WebKit again.
+[FIXED] VML gradients now more closely match <canvas> gradients. You most likely won't be able to tell the difference unless you've been using extremely large font sizes.
+[FIXED] Hover now works more reliably with links that are right next to window frame. Thanks Hannu!
 
 h2. 1.09 <small>(Oct 13 2009)</small>
 
