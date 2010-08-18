@@ -1,0 +1,25 @@
+h2. Known bugs
+
+h3. Generator
+
+* Certain glyphs in some fonts cannot be selected without including all glyphs. It seems that this may be a bug in FontForge itself. We are looking for a workaround.
+
+h3. Rendering
+
+* *Opera:* in some cases horizontal scrollbars might become visible even though there is no need to.
+* *All browsers:* @text-align: right@ and @justify@ may leave an unwanted gap, the size of one space character, to the right side of the text if the text spans over multiple lines.
+* *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
+
+h2. Incomplete features
+
+* @text-decoration@ has not yet been implemented for Internet Explorer. It doesn't work too well with multi-line text either.
+
+h2. Missing features
+
+* @word-spacing@ is currently unimplemented.
+* @:hover@ support is yet to be implemented, but is planned for inclusion ASAP. 
+* Text selection: until we find a solution that works in Opera, this feature will not be added. We have solutions for other browsers.
+
+h2. Planned features
+
+* Text rotation. Based on Internet Explorer's @rotation@ VML CSS extension.
