@@ -61,7 +61,7 @@ $('#page').load('content.html', function() {
 
 h2. @Cufon.replace(selector[, options])@
 
-Well, does the obvious. Also, calling @Cufon()@ is equivalent to using @Cufon.replace()@, e.g. @Cufon('h1')@ is the same as @Cufon.replace('h1')@.
+Well, does the obvious. Also, calling @Cufon()@ is equivalent to using @Cufon.replace()@, i.e. @Cufon('h1')@ is the same as @Cufon.replace('h1')@.
 
 @selector@ can be either a CSS selector (assuming you've loaded a compatible selector engine), an element or a collection of elements. 
 
@@ -76,13 +76,19 @@ h4. Using Cufon.replace() with DOM methods (assumes that the DOM is ready)
 
 <pre><code>Cufon.replace(document.getElementsByTagName('h2'));</code></pre>
 
+h4. Using Cufon.replace() with DOM methods (when it is unknown whether the DOM is ready)
+
+<pre><code>Cufon.DOM.ready(function() {
+	Cufon.replace(document.getElementsByTagName('h2'));
+});</code></pre>
+
 h3. Options
 
 @options@ is a JavaScript object containing special instructions for Cufón. The options are listed below.
 
 |_. Option |_. Description |_. Possible values |_. Default value |
 |_. color | The color of the text. Defined in CSS, unless you're using gradients (see [[Styling]] for more information). | 'red', '#f62315', .. | __Defined in CSS__ |
-|_. fontFamily | The name of the font you'd like to use. Defaults to the name of the font that was loaded last (e.g. last @<script>@). | __Name of any loaded font__ | __The name of the last font__ |
+|_. fontFamily | The name of the font you'd like to use. Defaults to the name of the font that was loaded last (i.e. last @<script>@). | __Name of any loaded font__ | __The name of the last font__ |
 |_. fontSize | The size of the font. Defined in CSS, *you should not touch this value*. Only use pixel values if you do. | '14px', '24px', '72px', .. | __Defined in CSS__ |
 |_. fontStretch | CSS3, cannot be defined in CSS. Goes against the specs by stretching the original font instead of choosing a suitable stretched variant. See "all possible values":http://www.w3.org/TR/css3-fonts/#font-stretch0 and "what they map to":http://msdn.microsoft.com/en-us/library/system.windows.fontstretches.aspx. | '160%', 'condensed', 'semi-expanded', .. | *'normal'* |
 |_. fontStyle | The style of the font. Defined in CSS, the best match is chosen by default. | 'normal', 'italic', 'oblique' | __Defined in CSS__ |
