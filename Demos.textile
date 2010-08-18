@@ -31,7 +31,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *id3 (bangkok)* "using cufón for nav and headings":http://www.id3.co.th
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
 * *Jesse Dodds* "using cufón for headings":http://new.graphicdznr.com
-* *Jung &amp; Willich | Werbeagentur Braunschweig* "using cufón for ... like everything. Custom hack for hyphenation":http://jungundwillich.de
+* *Jung &amp; Willich* "using cufón for ... like everything. Custom hack for hyphenation":http://jungundwillich.de by "Jung &amp; Willich | Werbeagentur Braunschweig":http://jungundwillich.de
 * *Katiliya* "using cufón for nav and headings":http://www.katiliya.com
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
 * *Le Moustachiste* "using cufón for nav, headings, titles (some undergoing hover behavior on parent link item)":http://www.lemoustachiste.com 
