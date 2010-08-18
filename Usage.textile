@@ -44,7 +44,7 @@ Then we include the font that we converted in Step 2. Nothing special here, you 
 
 Then we get to the magic part. We want to replace all @<h1>@ elements in the document. And that's exactly what the tell cufón to do, with @Cufon.replace('h1')@. Nothing else is needed, cufón will use the CSS associated with the elements and determine what to do. __You should not place Cufon.replace inside $(document).ready or similar functionality because it will make Step 4 ineffective.__
 
-In order to avoid unnecessary duplication cufón does not come bundled with a selector engine, which means that by default you'll only be able to use tag names (such as @h1@) as selectors. However, cufón detects quite a few popular JavaScript frameworks (such as jQuery, MooTools and Prototype) automatically, so if you're using one you'll only need to include it before cufón and things like @Cufon.replace('#content > h1:first-child')@ and @Cufon.replace('#nav a')@ will work just fine.
+In order to avoid unnecessary duplication cufón does not come bundled with a selector engine, which means that by default you'll only be able to use tag names (such as @h1@) as selectors. However, cufón detects quite a few popular JavaScript frameworks (such as jQuery, MooTools, Dojo and Prototype) automatically, so if you're using one you'll only need to include it before cufón and things like @Cufon.replace('#content > h1:first-child')@ and @Cufon.replace('#nav a')@ will work just fine.
 
 h2. Step 4 - Making Internet Explorer behave
 
