@@ -7,4 +7,4 @@ h2. Table of contents
 * [[Known bugs and issues]] - problems? see here first.
 * [[Trouble with font files]] - can't convert a file? try these instructions.
 * [[Links]] - related projects
-* [[Demos]] - simple use cases submitted by users
+* [[Demos]] - sites using cufón and examples submitted by our users
