@@ -1,3 +1,7 @@
+h2. 1.08 <small>(Sep 30 2009)</small>
+
+[FIXED] Fixed a bug that caused Cufon.refresh() (or multiple .replace() calls on the same element) to fail.
+
 h2. 1.07 <small>(Sep 25 2009)</small>
 
 [NEW] Added numerous other fields to the font copyright notice, including Trademark, Designer, Vendor URL and License information.
