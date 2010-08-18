@@ -34,3 +34,13 @@ This issue can be caused by two things. Either you are not using UTF-8 or your f
 h3. Solution
 
 Make sure your pages are UTF-8 encoded and that you've selected the appropriate glyph ranges. Basic Latin should be enough for most English-only sites. Combine Basic Latin with Latin-1 Supplement and you cover most European languages. You may also wish to select WordPress punctuation if your CMS (WordPress or not) tends to use typographic quotes instead of normal ones.
+
+h2. Q4. If I disable CSS every word is shown twice!
+
+h3. Cause
+
+You're seeing both the Cufón-replaced text and the regular text meant for printing and screen readers.
+
+h3. Solution
+
+There's none, but we don't think it's a problem. Why? Because the only people who disable CSS yet leave JavaScript on are web developers. And they only do that while they're testing things. If a real user somehow figures out a way to disable CSS, they most likely disable JavaScript too. Mobile browsers with limited or no CSS support either do not support JavaScript at all or at the very least support neither @<canvas>@ nor VML, which mean that Cufón is not activated at all. __(Semi-related note: Cufón works on the iPhone and other equally modern mobile browsers)__
