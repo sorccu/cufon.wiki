@@ -8,3 +8,5 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *Mark's Studio* "using cufón for navigation":http://www.marksstudio.co.uk
+* *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
+* *LastTweet* "using cufón for content":http://www.lasttweet.com
