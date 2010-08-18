@@ -30,7 +30,7 @@ The process is then repeated for the rest of the fonts given to the generator (i
 
 h3. The renderer
 
-The renderer is a bit more complicated. It consists of 3 parts - a Core, which provides the API and common functionality, and two rendering engines. One of them renders VML shapes and is used for Internet Explorer (it supports VML from version 5.5), while the other one uses the widely supported "HTML5":html5 "@<canvas>@":canvas element. Due to the path data already being VML, little work is needed in the VML engine. The canvas engine, however, must convert all paths to the corresponding sets of drawing commands provided by the canvas API. This turned out to be somewhat tricky at first, but a solution was found after two complete rewrites in the form of code generation and caching, resulting in a very fast renderer.
+The renderer is a bit more complicated. It consists of 3 parts - a Core, which provides the API and common functionality, and two rendering engines. One of them renders VML shapes and is used for Internet Explorer (it supports VML from version 5.5), while the other one uses the widely supported "HTML5":html5 "@<canvas>@":canvas element. Due to the path data already being VML, little work is needed in the VML engine. The canvas engine, however, must convert all paths to the corresponding sets of drawing commands provided by the canvas API. This turned out to be somewhat tricky at first, but a solution was found after two complete rewrites in the form of code generation and caching, resulting in a "very fast":http://bkwld.com/blog/2009/06/cufon-speed-test/ renderer.
 
 "Inline SVG":inlinesvg was also considered but quickly turned down due to it being surprisingly slow in the few browsers that actually support it properly.
 
