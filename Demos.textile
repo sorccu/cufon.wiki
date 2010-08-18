@@ -28,6 +28,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *EpLister* "using cufón for nav and headings":http://www.eplister.com
 * *Fashbo - fashion community* "using cufón for headings":http://www.fashbo.com by "A2 Design":http://www.a2design.biz
 * *Flash games* "using cufon for intro text with 'INFECTED' font":http://www.flash-games31.com
+* *GetResponse Email Marketing* "using cufón for headlines":http://www.getresponse.com 
 * *GERUWEB* "using cufón for h2 headlines":http://www.wir-wollen-ins-web.de
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
 * *iamseo* "using cufón for nav, logo and headings":http://www.iamseo.org by "Sydney SEO":http://www.searchmatters.com.au
