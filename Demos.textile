@@ -21,5 +21,5 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
 * *SOUND Phuket* "using cufón for nav and headings":http://www.soundphuket.com
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
-* *Language Tutors* "using cufón for h1 tags":http://languagetutors.com.au
-* *Cultivate web design Melbourne* "using cufón for titles":http://cultivatewebdesign.com.au
+* "Language Tutors Melbourne":http://languagetutors.com.au *using cufón for h1 tags*
+* "Cultivate web design Melbourne":http://cultivatewebdesign.com.au *using cufón for titles*
