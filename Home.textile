@@ -5,4 +5,5 @@ h2. Table of contents
 * [[About]] - what is it and how does it work?
 * [[Browser support]] - where can I use it?
 * [[Usage]] - how to use?
+* [[Styling]] - special cases and gotchas
 * [[Known bugs and issues]] - problems? see here first.
