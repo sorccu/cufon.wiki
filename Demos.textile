@@ -14,6 +14,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
 * *Katiliya* "using cufón for nav and headings":http://www.katiliya.com
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
+* *LuckyNY* "using cufón on top of Flash":http://www.luckyny.com/
 * *Mark Wickens's blog* "using cufón to display characters from APL - mathematically oriented programming language":http://blog.wickensonline.co.uk
 * *MBE* "using cufón for titles (h1 and h2) - very simple and common example":http://www.mbe.ro/
 * *Mountain America Jerky* "using cufón for almost all the text on the site!":http://www.mountainamericajerky.com
