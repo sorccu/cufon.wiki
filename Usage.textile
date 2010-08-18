@@ -2,7 +2,7 @@ Cufón has been designed with developers in mind. Therefore the API is simple an
 
 h2. Step 1 - Get cufón!
 
-It is highly recommended that you always use the "YUI-compressed":http://developer.yahoo.com/yui/compressor/ version of Cufón, available from the "cufón website":http://cufon.shoqolate.com/generate/.
+It is highly recommended that you always use the "YUI-compressed":http://developer.yahoo.com/yui/compressor/ version of cufón, available from the "cufón website":http://cufon.shoqolate.com/generate/.
 
 __Should you experience problems or if you just want to poke around a little, you may also use the "uncompressed version":http://github.com/sorccu/cufon/tree/master/js/cufon.js, available from GitHub.__
 
