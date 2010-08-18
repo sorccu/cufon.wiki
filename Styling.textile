@@ -16,7 +16,7 @@ Cufón supports most text-related CSS properties out-of-the-box, making Cufón-s
 
 h3. @color@
 
-Cufón extends the CSS color property to support gradients. They work like this:
+Cufón extends the CSS color property to support gradients. "Here's an example":http://cufon.shoqolate.com/examples/gradient.html. They work like this:
 
 <pre>
 <code>Cufon.replace('h1', {
