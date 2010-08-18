@@ -22,4 +22,5 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
 * *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
 * *SOUND Phuket* "using cufón for nav and headings":http://www.soundphuket.com
+* *Mark Wickens's blog* "using cufón to display characters from APL - mathematically oriented programming language":http://blog.wickensonline.co.uk
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
