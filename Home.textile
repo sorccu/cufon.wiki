@@ -4,6 +4,7 @@ h2. Table of contents
 * [[Browser support]] - where can I use it?
 * [[Usage]] - how to use?
 * [[API]] - the complete guide
+* [[FAQ]] - common problems and solutions
 * [[Styling]] - special cases and gotchas
 * [[Changelog]] - what's new?
 * [[Known bugs and issues]] - problems? see here first.
