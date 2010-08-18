@@ -36,3 +36,4 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Wina&Sery* "using cufón for headlines and naviation":http://www.winaisery.pl/
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
 * *Zack Herrera Photo* "using cufón for headings, navigation and small amounts of dynamic text":http://www.zackherreraphoto.com
+* *paukr* "using cufón for titles and main navigation":http://www.paukr.de
