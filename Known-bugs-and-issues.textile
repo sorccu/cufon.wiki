@@ -11,7 +11,7 @@ h3. Rendering
 * *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
 * *Internet Explorer:* @rgba()@ is only supported in textShadow.
 * *Firefox 1.5:* @rgba()@ colors are not supported at all.
-* *Firefox 1.5-2.0:* you must use a strict doctype.
+* *Firefox 1.5 and 2.0:* you must use a strict doctype.
 
 h2. Incomplete features
 
