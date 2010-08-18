@@ -1,4 +1,4 @@
-h2. Q1. Cuf처n only works in IE 8, Firefox 3.5 and Safari 3.2+. Why?
+h2(#faq-1). #1) Cuf처n only works in IE 8, Firefox 3.5 and Safari 3.2+. Why?
 
 h3. Cause
 
@@ -15,7 +15,7 @@ Load a JavaScript framework or a stand-alone selector engine before Cuf처n. Cuf�
 
 For a more light-weight solution you can use a stand-alone selector engine. We recommend "Sizzle":http://sizzlejs.com/.
 
-h2. Q2. I can't get my custom font to show up!
+h2(#faq-2). #2) I can't get my custom font to show up!
 
 h3. Cause
 
@@ -25,7 +25,7 @@ h3. Solution
 
 Double-check your paths and make sure you've whitelisted the correct domains. If in doubt, try generating the font with no restrictions at all (just remember to add them back later). If everything works after that you probably forgot to whitelist the correct domain (or you simply mistyped it).
 
-h2. Q3. Some characters do not show up at all!
+h2(#faq-3). #3) Some characters do not show up at all!
 
 h3. Cause
 
@@ -35,7 +35,7 @@ h3. Solution
 
 Make sure your pages are UTF-8 encoded and that you've selected the appropriate glyph ranges. Basic Latin should be enough for most English-only sites. Combine Basic Latin with Latin-1 Supplement and you cover most European languages. You may also wish to select WordPress punctuation if your CMS (WordPress or not) tends to use typographic quotes instead of normal ones.
 
-h2. Q4. If I disable CSS every word is shown twice!
+h2(#faq-4). #4) If I disable CSS every word is shown twice!
 
 h3. Cause
 
@@ -44,3 +44,13 @@ You're seeing both the Cuf처n-replaced text and the regular text meant for print
 h3. Solution
 
 There's none, but we don't think it's a problem. Why? Because the only people who disable CSS yet leave JavaScript on are web developers. And they only do that while they're testing things. If a real user somehow figures out a way to disable CSS, they most likely disable JavaScript too. Mobile browsers with limited or no CSS support either do not support JavaScript at all or at the very least support neither @<canvas>@ nor VML, which mean that Cuf처n is not activated at all. __(Semi-related note: Cuf처n works on the iPhone and other equally modern mobile browsers)__
+
+h2(#faq-5). #5) There's a delay before anything is replaced. Can I get rid of it?
+
+h3. Cause
+
+Delays can be caused by many things. The most common cross-browser delay causing issue is having external @<script>@s (the @src@ attribute is set) in @<body>@, such as Google Analytics and Vimeo / Twitter feeds. Internet Explorer on the other hand does not require anything special for a delay to appear, they come and go "just because". It's also possible that you page simply loads very slowly for some reason.
+
+h3. Solution
+
+Either use @Cufon.now()@ (see [[API]]) or temporarily hide everything you're going to replace (see "Styling":http://wiki.github.com/sorccu/cufon/styling#jump-special-cases). @Cufon.now()@ alone might not work in all cases.
