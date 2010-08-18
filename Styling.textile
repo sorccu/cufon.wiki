@@ -156,3 +156,13 @@ Similar to @cufon-active@, but only available when the document and/or CSS style
 </pre>
 
 As soon as everything's up and running @cufon-loading@ is removed from the root element and things become visible again.
+
+h3. @cufon-ready@ <small>(since: 1.02)</small>
+
+Works opposite to @cufon-loading@. Added to the root element right after @cufon-loading@ has been removed, just when @Cufon.replace()@ calls are about to be executed for the first time. Meant for last minute CSS changes.
+
+<pre>
+<code>.cufon-ready h1 { /* for Cufon.replace('h1') */
+	font-size: 3em;
+}</code>
+</pre>
