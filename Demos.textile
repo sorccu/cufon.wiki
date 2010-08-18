@@ -73,5 +73,9 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Zack Herrera Photo* "using cufón for headings, navigation and small amounts of dynamic text":http://www.zackherreraphoto.com
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
 * *4b8 url shortener* "cufon used in headlines and links":http://4b8.de
+* *Nakliyat Platformu* "Evden eve nakliyat":http://www.evdeneve.gen.tr
+* *Evden Eve Nakliyat* "Evden eve nakliyat firmaları":http://www.evdenevenakliyat.com
+* *Mesafe* "İller Arası Mesafe":http://www.illerarasimesafe.com
+* *Ankara Nakliyat* "Ankara evden eve nakliyat":http://www.ankaranakliyat.org
 * *Webservice* "cufon used in headlines, links and some":http://webservices.ge
 **FerienwohnungGreetsiel*"cufon used for navigation and for headings!":http://www.greetsiel-feriendomizil.de
