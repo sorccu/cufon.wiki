@@ -34,6 +34,10 @@ If your text spans multiple rows and you want equal "line-height":http://www.w3.
 
 Also, should you use a non-strict doctype, @line-height@ may not behave correctly.
 
+h3. @overflow@
+
+If the element that contains the replaced text (or any of its ancestors) has @overflow@ set to any other value than "visible", the replaced text may stay in place when the element in question is scrolled, just as if it had @position: fixed@ set. This is an "old":http://tagsoup.com/cookbook/css/fixed/, "known bug":http://www.cssplay.co.uk/layouts/fixed.html in Internet Explorer, often used to achieve a @position: fixed@ -like effect. You can get rid of this issue by setting the element with the overflow to @position: relative@.
+
 h3. @text-shadow@
 
 Partially supported. Due to lack of native support in many browsers, this value cannot be read from CSS, and must be specified as an option instead. Offsets defined in units other than pixels are not supported, neither is blur. "Examples":http://cufon.shoqolate.com/examples/text-shadow.html
