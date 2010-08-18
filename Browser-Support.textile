@@ -10,7 +10,7 @@ Any reasonably recent Gecko and WebKit variant should also work just fine. If no
 
 fn1. While the script works fine on Internet Explorer, it may fail when using a "standalone" IE versions.
 
-fn2. Internet Explorer 8 is supported starting from RC1. Please note that VML is still slightly broken in RC1 (it's very slow), but the Internet Explorer team is working on it.
+fn2. Internet Explorer 8 is supported starting from RC1. Please note that VML is still slightly broken in RC1 (it's very slow), but the Internet Explorer team is working on it. *Note: This wasn't fixed in the final version. We're in the process of implementing a work-around.*
 
 fn3. rgba() values are not supported in Firefox 1.5
 
