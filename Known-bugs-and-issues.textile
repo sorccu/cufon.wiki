@@ -6,7 +6,7 @@ h3. Generator
 
 h3. Rendering
 
-* *All browsers:* @text-align: right@ and @justify@ may leave an unwanted gap, the size of one space character, to the right side of the text if the text spans over multiple lines.
+* *All browsers:* @text-align: justify@ is equal to @text-align: left@
 * *All browsers:* @line-height@ does not work as expected under non-strict doctypes.
 * *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
 * *Internet Explorer:* while replacing links (@<a>@) works just fine, you may run into cases where the mouse cursor flickers on hover. This is caused by the link "not having layout":http://reference.sitepoint.com/css/haslayout and can be fixed in your CSS (see the link for details). Cufón does not do this automatically for you, as our philosophy is to not interfere with the rest of the document.
