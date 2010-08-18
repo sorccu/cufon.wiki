@@ -1,0 +1,15 @@
+Cufón has been tested and fully works in the following browsers:
+
+* Internet Explorer 6 and 7
+* Mozilla Firefox 2+
+* Safari 3+
+* Opera 9.5+
+* Google Chrome
+
+Additionally any reasonably recent Gecko and WebKit variant should work just fine.
+
+Support for the following browsers is planned:
+
+* Internet Explorer 5.5 - untested
+* Firefox 1.5 - untested
+* Safari 2 - does not work
