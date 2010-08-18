@@ -6,7 +6,6 @@ h3. Generator
 
 h3. Rendering
 
-* *Opera:* in some cases horizontal scrollbars might become visible even though there is no need to.
 * *All browsers:* @text-align: right@ and @justify@ may leave an unwanted gap, the size of one space character, to the right side of the text if the text spans over multiple lines.
 * *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
 
