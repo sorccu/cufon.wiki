@@ -23,4 +23,6 @@ h2. Missing features
 h2. Planned features
 
 * Text rotation. Based on Internet Explorer's @rotation@ VML CSS extension.
-* Support for right-to-left and "bi-directional text":http://en.wikipedia.org/wiki/Bi-directional_text
+* Support for right-to-left and "bi-directional text":http://en.wikipedia.org/wiki/Bi-directional_text 
+* @text-stroke@ (as "implemented":http://webkit.org/blog/85/introducing-text-stroke/ by WebKit)
+* @font-variant: small-caps@ (for non-small-caps fonts by scaling uppercase letters)
