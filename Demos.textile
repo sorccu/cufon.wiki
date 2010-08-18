@@ -28,7 +28,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Katiliya* "using cufón for nav and headings":http://www.katiliya.com
 * *Kreativehouse Design* "Italian creative studio, replace portfolio headings and intro text":http://www.kreativehouse.it
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
-* *Le Moustachiste* "using cufón for nav and headings":http://www.lemoustachiste.com 
+* *Le Moustachiste* "using cufón for nav, headings, titles (some undergoing hover behavior on parent link item)":http://www.lemoustachiste.com 
 * *Linklist*: "linkli.st":http://linkli.st
 * *LuckyNY* "using cufón on top of Flash":http://www.luckyny.com/
 * *Lustige Streiche* "using cufón for headlines and links":http://www.lustige-streiche.de
