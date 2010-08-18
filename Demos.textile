@@ -1,4 +1,4 @@
-Here you can find some examples submitted by our users. Feel free to add your own!
+This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
-__From **David**:__
-bq. I have created a live demo whilst playing with Cufon, this demonstrates the basic functionality, as per the guidelines on the wiki. Please find it available here, "Basic example":http://www.squaresphere.co.uk/cufon_test/ to see the code simply view source on the page.
+* *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
+* *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
