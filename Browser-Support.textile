@@ -1,4 +1,4 @@
-h2. Textendr has been tested and fully works in the following browsers:
+h2. Cufón has been tested and fully works in the following browsers:
 
 * Internet Explorer 6 and 7
 * Mozilla Firefox 2+ (see below)
@@ -8,7 +8,7 @@ h2. Textendr has been tested and fully works in the following browsers:
 
 Any reasonably recent Gecko and WebKit variant should also work just fine. If not, we'd like to hear about it.
 
-__Note: in order for Textendr to work properly in Firefox 2, you must use a strict doctype. This limitation will be removed some time soon.__
+__Note: in order for Cufón to work properly in Firefox 2, you must use a strict doctype. This limitation will be removed some time soon.__
 
 h2. Support for the following browsers is planned:
 
