@@ -41,3 +41,24 @@ Partially supported. Due to lack of native support in many browsers, this value 
 h3. @word-spacing@
 
 Not supported.
+
+h2. @:hover@
+
+For performance reasons @:hover@ is not enabled by default, which means that you'll have to enable it separately for elements that need it. You can do this with with:
+
+<pre>
+<code>Cufon.replace('h1', {
+	hover: true
+});</code>
+</pre>
+
+By default cufón will only apply @:hover@ effects to links. You can change this with:
+
+<pre>
+<code>Cufon.replace('h1', {
+	hover: true,
+	hoverables: { strong: true, em: true }
+});</code>
+</pre>
+
+which would enable @:hover@ for @<strong>@ and @<em>@ as well. Nesting @:hover@-enabled elements is unrecommended and may lead to unpredictable results.
