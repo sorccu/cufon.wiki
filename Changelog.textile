@@ -1,4 +1,4 @@
-h2. 1.04 <small>(in development)</small>
+h2. 1.04 <small>(Sep 13 2009)</small>
 
 [NEW] New option: autoDetect. Allows you to specify font-family in your CSS instead of using the fontFamily option. Does NOT work in Opera, disabled by default.
 [NEW] Added YUI (2.7) selector support.
