@@ -2,6 +2,7 @@ h2. Known bugs
 
 h3. Generator
 
+* As of yet the generator does not give any useful error messages. Sorry! But until we come up with something, there is an easy way to tell what went wrong. If upon generation you are redirected back to the original page, it is likely that you did not check the EULA and/or Terms checkbox. You must accept both in order to use the generator. And if you get a blank page, you were likely trying to upload a font that isn't currently supported, or the file was too large (the limit is about 5 megabytes). At the moment we only support TTF, OTF and PFB fonts.
 * Certain glyphs in some fonts cannot be selected without including all glyphs. It seems that this may be a bug in FontForge itself. We are looking for a workaround.
 
 h3. Rendering
@@ -9,9 +10,11 @@ h3. Rendering
 * *All browsers:* @text-align: right@ and @justify@ may leave an unwanted gap, the size of one space character, to the right side of the text if the text spans over multiple lines.
 * *All browsers:* @line-height@ does not work as expected under non-strict doctypes.
 * *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
+* *Internet Explorer:* while replacing links (@<a>@) works just fine, you may run into cases where the mouse cursor flickers on hover. This is caused by the link "not having layout":http://reference.sitepoint.com/css/haslayout and can be fixed in your CSS (see the link for details). Cufón does not do this automatically for you, as our philosophy is to not interfere with the rest of the document.
 * *Internet Explorer:* @rgba()@ is only supported in textShadow.
+* *Internet Explorer 6:* there have been some cases where, at times, the last replaced word in the whole document may not show up. If this happens, horizontal scrollbars may also appear. This bug is currently our highest priority and will be fixed soon.
 * *Firefox 1.5:* @rgba()@ colors are not supported at all.
-* *Firefox 1.5 and 2.0:* you must use a strict doctype.
+* *Firefox 1.5 and 2.0:* you *must* use a strict doctype.
 
 h2. Incomplete features
 
