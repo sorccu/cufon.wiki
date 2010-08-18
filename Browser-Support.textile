@@ -1,14 +1,16 @@
 h2. Cufón has been tested and works in the following browsers:
 
-* Internet Explorer 6 and 7
-* Mozilla Firefox[1] 1.5+
+* Internet Explorer 6, 7 and 8[1]
+* Mozilla Firefox[2] 1.5+
 * Safari 3+
 * Opera 9.5+
 * Google Chrome
 
 Any reasonably recent Gecko and WebKit variant should also work just fine. If not, we'd like to hear about it.
 
-fn1. rgba() values are not supported in Firefox 1.5
+fn1. Internet Explorer 8 is supported starting from RC1. Please note that VML is still slightly broken in RC1 (it's very slow), but the Internet Explorer team is working on it.
+
+fn2. rgba() values are not supported in Firefox 1.5
 
 h2. Support for the following browsers is planned:
 
