@@ -1,4 +1,4 @@
-h2. 1.03 <small>(in development)</small>
+h2. 1.03 <small>(Aug 25 2009)</small>
 
 [NEW] The generator now automatically whitelists the www-less form (e.g. example.org) of a domain as well even if only the www-form (e.g. www.example.org) was specified.
 [NEW] Added Fontsmith to the list of foundries that require a separate license.
