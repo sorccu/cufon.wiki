@@ -1,5 +1,6 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
+* *4b8 url shortener* "cufon used in headlines and links":http://4b8.de
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
 * *bananapoker* "using cufón for all headings and nav":http://www.bananapoker.com
