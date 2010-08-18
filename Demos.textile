@@ -57,7 +57,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Rakie and Jake* "using cufón for nav and headings":http://www.rakieandjake.com/
 * *Raytown Chamber of Commerce* "using cufón for headings":http://www.raytownchamber.com/
 * *Ross Malpass* "using cufón for headings":http://rossmalpass.co.uk
-* *ServiceCut* "using cufón for headings, navigation and quotes":http://servicecut.nl
+* *ServiceCut* "using cufón for tooltips":http://servicecut.nl
 * *Shea Media* "using cufón for headings and nav":http://www.sheamediaco.com/
 * *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
 * *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
