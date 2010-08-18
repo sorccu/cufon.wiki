@@ -4,7 +4,7 @@ Cufón aims to become a worthy alternative to "sIFR":sifr, which despite its mer
 # Compatibility - it has to work on every major browser on the market
 # Ease of use - no or near-zero configuration needed for standard use cases
 # Speed - it has to be fast, even for sufficiently large amounts of text
-
+# "Copyright Ukraine":http://www.arzinger.ua/index.php?page=pract&id=21
 And now, after nearly a year of planning and research we believe that these requirements have been met.
 
 h2. So, how does it work?
