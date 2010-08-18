@@ -1,6 +1,8 @@
 h2. 1.02 <small>(in development)</small>
 
 [NEW] New CSS class: @cufon-ready@. Added to the root element right before the magic happens.
+[FIXED] Cufónized elements are now recognized more reliably.
+[FIXED] Fixed a bug that caused spaces to be ignored in some cases. Thanks Louis!
 
 h2. 1.01 <small>(Jul 24 2009)</small>
 
