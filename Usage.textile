@@ -1,0 +1,18 @@
+Cufón has been designed with developers in mind. Therefore the API is simple and configuration is usually not needed at all, as most of the needed information is provided by CSS style sheets.
+
+Let's start with a simple use case:
+
+<pre>
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<script src="js/cufon.js" type="text/javascript"></script>
+		<script src="js/Frutiger_LT_Std.font.js" type="text/javascript"></script>
+		<script type="text/javascript">
+			Cufon.replace('h1');
+		</script>
+	</head>
+	<body>
+		<h1>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</h1>
+	</body>
+</html>
+</pre>
