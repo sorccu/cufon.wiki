@@ -1,7 +1,8 @@
 h2. 1.03 <small>(in development)</small>
 
-[NEW] Added Fontsmith to the list of foundries that require a separate license.
 [NEW] The generator now automatically whitelists the www-less form (e.g. example.org) of a domain as well even if only the www-form (e.g. www.example.org) was specified.
+[NEW] Added Fontsmith to the list of foundries that require a separate license.
+[NEW] Added Berthold to the list of foundries that require a separate license.
 
 h2. 1.02 <small>(Aug 5 2009)</small>
 
