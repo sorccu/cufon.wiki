@@ -1,12 +1,14 @@
-Cufón supports most text-related CSS properties out-of-the-box, making cufón-specific CSS rules completely unnecessary in most cases. However, extra care is sometimes needed with the following properties:
+Textendr supports most text-related CSS properties out-of-the-box, making Textendr-specific CSS rules completely unnecessary in most cases. However, extra care is sometimes needed with the following properties:
 
 h3. @font-size@
 
-Due to differences in the way browsers report computed CSS values, the size of the replaced text may vary by one pixel. This is usually very hard to see, but in case you need absolute control you may specify a pixel value instead, either in the CSS file itself or as a configuration setting.
+Due to differences in the way browsers return computed CSS values, the size of the replaced text may vary by one pixel. This is usually very hard to even notice, but in case you need absolute control you may specify a pixel value instead, either in the CSS file itself or as a configuration setting during replacement.
 
 h3. @line-height@
 
-If your text spans multiple rows and you want equal "line-height":http://www.w3.org/TR/CSS21/visudet.html#propdef-line-height in every supported browser, you must use a value other than "normal" (which is the initial value). The same is true even for regular text, but it is easy to think that cufón might be at fault.
+If your text spans multiple rows and you want equal "line-height":http://www.w3.org/TR/CSS21/visudet.html#propdef-line-height in every supported browser, you must use a value other than "normal" (which is the initial value). The same is true even for regular text, but it is easy to think that Textendr might be at fault.
+
+Also, should you use a non-strict doctype, @line-height@ may not behave correctly.
 
 h3. @word-spacing@
 
