@@ -40,7 +40,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Netsi1964* "Embeding custom fonts - Is it easy? Lets test 'cufón'":http://www.netsi.dk/showcases/cufon.html
 * *Original Travel* "using cufón for headings":http://originaltravel.co.uk/
 * *paukr* "using cufón for titles and main navigation":http://www.paukr.de
-* *Pizzeria Soprano* "using cufón for headings, and important text areas":http://soprano.lublin.pl
+* *Pizzeria Soprano* "using cufón for headings, and important text areas":http://soprano.lublin.pl by "Devoth Design":http://www.devoth.com
 * *PokerString.com* "cufónized logo, menus and post titles":http://pokerstring.com
 * *Rakie and Jake* "using cufón for nav and headings":http://www.rakieandjake.com/
 * *Ross Malpass* "using cufón for headings":http://rossmalpass.co.uk
