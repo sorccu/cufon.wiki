@@ -5,7 +5,7 @@ You should load all external style sheets _before_ the Cufón JavaScript files, 
 <pre>
 <code><link rel="stylesheet" type="text/css" href="style.css" />
 <script type="text/javascript" src="cufon-yui.js"></script>
-<script type="text/javascript" src="Frutiger_LT_Std.font.js"></script></code>
+<script type="text/javascript" src="Vegur_400.font.js"></script></code>
 </pre>
 
 Doing this guarantees that the style sheet finishes loading before any attempts to replace text are made.
