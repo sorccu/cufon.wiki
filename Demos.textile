@@ -1,12 +1,11 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
 * *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
-* *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
+* *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
+* *LastTweet* "using cufón for content":http://www.lasttweet.com* *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
 * *bed buzz* "using cufón for nav and headings":http://www.bed-buzz.com
 * *bedmgmt* "using cufón for nav and headings":http://www.bedmgmt.com
 * *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *Mark's Studio* "using cufón for navigation":http://www.marksstudio.co.uk
-* *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
-* *LastTweet* "using cufón for content":http://www.lasttweet.com
