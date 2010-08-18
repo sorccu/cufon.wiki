@@ -1,0 +1,9 @@
+Cufón supports most text-related CSS properties out-of-the-box. However, extra care is sometimes needed for the following properties:
+
+h3. @line-height@
+
+If your text spans multiple rows and you want equal "line-height":http://www.w3.org/TR/CSS21/visudet.html#propdef-line-height in every supported browser, you must use a value other than "normal" (which is the initial value). The same is true even for regular text, but it is easy to think that cufón might be at fault.
+
+h3. @word-spacing@
+
+Not supported.
