@@ -1,5 +1,4 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
-* *Design Experience Project* "cufon used in header and navigation":http://www.designexperienceproject.com
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
 * *atoxi* "using cufón for body :)":http://www.atoxi.com
@@ -19,6 +18,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
 * *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
+* *Design Experience Project* "cufon used in header and navigation":http://www.designexperienceproject.com
 * *Egret Windows* "using cufón for headings":http://www.mountainamericajerky.com by "Denver SEO":http://www.seodenver.com
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *EpLister* "using cufón for nav and headings":http://www.eplister.com
