@@ -8,10 +8,9 @@ h2. Cufón has been tested and works in the following browsers:
 
 Any reasonably recent Gecko and WebKit variant should also work just fine. If not, we'd like to hear about it.
 
-fn1. rgba() colors are not supported in Firefox 1.5
+fn1. rgba() values are not supported in Firefox 1.5
 
 h2. Support for the following browsers is planned:
 
 * Internet Explorer 5.5 - untested
-* Firefox 1.5 - untested
 * Safari 2 - does not work
