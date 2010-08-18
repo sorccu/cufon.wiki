@@ -4,7 +4,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
 * *bed buzz* "using cufón for nav and headings":http://www.bed-buzz.com
 * *bedmgmt* "using cufón for nav and headings":http://www.bedmgmt.com
-* *bedsupperclub* "using cufón for headings & nav, @font-face for body copy. English and Thai scripts":http://www.bedsupperclub.com 
+* *bedsupperclub* "using cufón for headings & nav, @font-face for body copy. Roman and Thai scripts":http://www.bedsupperclub.com 
 * *Bj&oslash;rn Enki Web Design* "using cufón for headings and sub headings":http://www.bjornenki.com
 * *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
 * *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
