@@ -8,8 +8,6 @@ h2. Cufón has been tested and fully works in the following browsers:
 
 Any reasonably recent Gecko and WebKit variant should also work just fine. If not, we'd like to hear about it.
 
-__Note: in order for Cufón to work properly in Firefox 2, you must use a strict doctype. This limitation will be removed some time soon.__
-
 h2. Support for the following browsers is planned:
 
 * Internet Explorer 5.5 - untested
