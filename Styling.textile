@@ -2,7 +2,7 @@ Cufón supports most text-related CSS properties out-of-the-box, making Cufón-s
 
 h3. @font-size@
 
-Due to differences in the way browsers return computed CSS values, the size of the replaced text may vary by one pixel. This is usually very hard to even notice, but in case you need absolute control you may specify a pixel value instead, either in the CSS file itself or as a configuration setting during replacement. Predefined keywords such as "larger" and "smaller" are not supported in Internet Explorer.
+Due to differences in the way browsers return computed CSS values, the size of the replaced text may vary by one pixel. This is usually very hard to even notice, but in case you need absolute control you may specify a pixel value instead, either in the CSS file itself or as a configuration setting during replacement. Predefined keywords such as "larger" and "xx-small" are not supported in Internet Explorer.
 
 h3. @line-height@
 
