@@ -1,6 +1,6 @@
 h2. External style sheets
 
-You should define all external style sheets _before_ the cufón JavaScript files, like this:
+You should load all external style sheets _before_ the cufón JavaScript files, like this:
 
 <pre>
 <code><link rel="stylesheet" type="text/css" href="style.css" />
@@ -76,7 +76,19 @@ h3. @line-height@
 
 If your text spans multiple rows and you want equal "line-height":http://www.w3.org/TR/CSS21/visudet.html#propdef-line-height in every supported browser, you must use a value other than "normal" (which is the initial value). The same is true even for regular text, but it is easy to think that cufón might be at fault.
 
-Also, should you use a non-strict doctype, @line-height@ may not behave correctly.
+Values lower than 1.2 (which is usually the default) behave as if @line-height: 1.2@ was set.
+
+*+You must use a strict (or HTML 5) doctype for line-height to work properly!+* Otherwise, here's what you can expect to happen:
+
+|_. Browser |_. HTML 5 |_. Strict doctype |_. Transitional doctype |_. Quirks mode |
+|_. Internet Explorer 6.0 | %{color:green}works% | %{color:green}works% | %{color:green}works% | %{color:green}works% |
+|_. Internet Explorer 7.0 | %{color:green}works% | %{color:green}works% | %{color:green}works% | %{color:green}works% |
+|_. Internet Explorer 8.0 | %{color:green}works% | %{color:green}works% | %{color:red}no effect% | %{color:green}works% |
+|_. Firefox 1.5-2.0 | %{color:green}works% | %{color:green}works% | %{color:green}works% | %{color:green}works% |
+|_. Firefox 3.0+ | %{color:green}works% | %{color:green}works% | %{color:red}no effect% | %{color:red}no effect% |
+|_. Safari 3.0+ | %{color:green}works% | %{color:green}works% | %{color:red}no effect% | %{color:red}no effect% |
+|_. Opera 9.5+ | %{color:green}works% | %{color:green}works% | %{color:red}no effect% | %{color:red}no effect% |
+|_. Chrome 1.0+ | %{color:green}works% | %{color:green}works% | %{color:red}no effect% | %{color:red}no effect% |
 
 h3. @overflow@
 
