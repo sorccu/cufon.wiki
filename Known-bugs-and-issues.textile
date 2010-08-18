@@ -1,3 +1,5 @@
+Use our "issue tracker":http://github.com/sorccu/cufon/issues to report new bugs.
+
 h2. Known bugs
 
 * *Internet Explorer:* should you not call @Cufon.now()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
