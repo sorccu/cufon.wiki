@@ -1,6 +1,8 @@
 Cufón has been designed with developers in mind. Therefore the API is simple and configuration is usually not needed at all, as most of the needed information is provided by CSS style sheets.
 
-*Prefer video? "Try the helpful screencast":http://net.tutsplus.com/videos/screencasts/the-easiest-way-to-use-any-font-you-wish/ by "Jeffrey Way":http://net.tutsplus.com/author/jeffreyway/ of "Nettuts+":http://net.tutsplus.com/!*
+See [[API]] for more detailed, JavaScript-specific documentation. For experienced users only!
+
+*Prefer video? "Try the helpful screencast":http://net.tutsplus.com/videos/screencasts/the-easiest-way-to-use-any-font-you-wish/ by "Jeffrey Way":http://net.tutsplus.com/author/jeffreyway/*
 
 h2. Step 1 - Get cufón!
 
