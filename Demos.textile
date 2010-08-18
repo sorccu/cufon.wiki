@@ -8,10 +8,10 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
+* *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
 * *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
-* *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations & CSS sliding doors":http://www.inkreel.com/
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
 * *Mountain America Jerky* "using cufón for almost all the text on the site!":http://www.mountainamericajerky.com
 * *Rakie and Jake* "using cufón for nav and headings":http://www.rakieandjake.com/
