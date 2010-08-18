@@ -14,3 +14,13 @@ Load a JavaScript framework or a stand-alone selector engine before Cuf√≥n. Cuf√
 </code></pre>
 
 For a more light-weight solution you can use a stand-alone selector engine. We recommend "Sizzle":http://sizzlejs.com/.
+
+h2. Q2. Some characters do not show up at all
+
+h3. Cause
+
+This issue can be caused by two things. Either you are not using UTF-8 or your font does not support the characters you need (or you simply forgot to include them when you generated the font).
+
+h3. Solution
+
+Make sure your pages are UTF-8 encoded and that you've selected the appropriate glyph ranges. Basic Latin should be enough for most English-only sites. Combine Basic Latin with Latin-1 Supplement and you cover most European languages.
