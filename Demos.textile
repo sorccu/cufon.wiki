@@ -31,6 +31,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *MBE* "using cufón for titles (h1 and h2) - very simple and common example":http://www.mbe.ro/
 * *Mountain America Jerky* "using cufón for almost all the text on the site!":http://www.mountainamericajerky.com  by "Katz Web Services, Inc.":http://www.katzwebservices.com
 * *Original Travel* "using cufón for headings":http://originaltravel.co.uk/
+* *PokerString.com* "cufónized logo, menus and post titles":http://pokerstring.com
 * *Rakie and Jake* "using cufón for nav and headings":http://www.rakieandjake.com/
 * *Ross Malpass* "using cufón for headings":http://rossmalpass.co.uk
 * *Shea Media* "using cufón for headings and nav":http://www.sheamediaco.com/
