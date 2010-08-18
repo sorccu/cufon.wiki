@@ -3,3 +3,4 @@ Welcome to the cufón wiki!
 * [[About]] - what is it and how does it work?
 * [[Browser support]] - where can I use it?
 * [[Usage]] - how to use?
+* [[Known bugs and issues]] - problems? see here first.
