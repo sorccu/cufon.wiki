@@ -5,6 +5,7 @@ h2. 1.10 <small>(in development)</small>
 [NEW] Added support for BBC Glow's selector engine.
 [NEW] The generator now remembers the glyphs you've previously used, and domains can be saved too.
 [NEW] Shortened the glyph list and slightly improved some descriptions.
+[NEW] New option: trim. If 'simple', trims all preceding and following whitespace. If 'advanced', does what it previously did. Defaults to 'simple'.
 [FIXED] Removed Hoefler & Frere-Jones from the list of foundries requiring a separate license. They have decided not to offer a compatible license for now.
 [FIXED] Added @<noscript>@ to the list of elements that are ignored by default.
 [FIXED] Latin-1 Supplement now covers the Euro symbol too because you might expect that. Also added a new predefined glyph group for Currency Symbols.
