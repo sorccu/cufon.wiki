@@ -1,3 +1,7 @@
+h2. 1.10 <small>(in development)</small>
+
+[NEW] It's now possible to specify alternative options for the :hover state. In other words, you can now use a different gradient / textShadow with :hover.
+
 h2. 1.05 <small>(Sep 16 2009)</small>
 
 [NEW] Slightly improved white-space handling by creating lists of elements to ignore and elements with no text content. 
