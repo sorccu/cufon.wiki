@@ -2,14 +2,22 @@ Cufón has been designed with developers in mind. Therefore the API is simple an
 
 Note: for simplicity, all examples use a HTML4 "doctype":http://www.w3.org/QA/2002/04/valid-dtd-list.html instead of an XHTML doctype. You may use any doctype you want as long as it doesn't trigger "Quirks mode":http://www.quirksmode.org/css/quirksmode.html. 
 
-Let's start with a simple use case:
+h2. Step 1. Get cufón!
+
+It is highly recommended that you always use the "YUI-compressed":http://developer.yahoo.com/yui/compressor/ version of cufón, available from the "cufón website":http://cufon.shoqolate.com/generate/.
+
+__Should you experience problems or if you just want to poke around a little, you may also use the "uncompressed version":http://github.com/sorccu/cufon/tree/master/js/cufon.js, available from GitHub.__
+
+h2. Step 2. Generate a font
+
+h2. Step 3. Replacing text
 
 <pre>
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
    "http://www.w3.org/TR/html4/strict.dtd">
 <html>
 	<head>
-		<script src="cufon.js" type="text/javascript"></script>
+		<script src="cufon-yui.js" type="text/javascript"></script>
 		<script src="Frutiger_LT_Std_400.font.js" type="text/javascript"></script>
 		<script type="text/javascript">
 			Cufon.replace('h1');
@@ -20,3 +28,5 @@ Let's start with a simple use case:
 	</body>
 </html>
 </pre>
+
+So what exactly happens here? First, on line 4, we include the "YUI compressed":http://developer.yahoo.com/yui/compressor/ version of cufón that you should always use.
