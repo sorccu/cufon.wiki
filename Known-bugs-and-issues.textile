@@ -5,6 +5,7 @@ h2. Known bugs
 * *Internet Explorer:* should you not call @Cufon.now()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
 * *Internet Explorer:* @rgba()@ is only supported in textShadow.
 * *Firefox 1.5:* @rgba()@ colors are not supported at all.
+* *Opera*: Cufon will refuse to load when any of your CSS files is completely empty (0 characters) 
 * *All:* If you use 'cufon' as the class you are replacing, you will get JS errors on Cufon.refresh()
 
 h2. Known issues that will likely not be fixed
