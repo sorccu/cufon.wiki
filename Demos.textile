@@ -11,7 +11,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *bedsupperclub* "using cufón for headings & nav, @font-face for body copy. Roman and Thai scripts":http://www.bedsupperclub.com 
 * *Bj&oslash;rn Enki Web Design* "using cufón for headings and sub headings":http://www.bjornenki.com
 * *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
-* *BozBoz* "using Cufón for all headings":http://www.bozboz.co.uk/
+* *Web Design Brighton* "using Cufón for all headings":http://www.bozboz.co.uk/
 * *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
 * *Colchester Free Festival* "Cufon used for countdown page, auto refreshes font on change":http://www.colchesterfreefestivalc.o.uk
 * *Cristian Grossi Illustrator* "Italian artist, replace portfolio headings and intro text":http://www.crixtian.it
@@ -22,7 +22,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
 * *Design Experience Project* "cufon used in header and navigation by pisake cho":http://www.designexperienceproject.com
 * *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
-* *Eclipse Ski* "using Cufón for all headings":http://www.eclipseski.co.uk/ by "BozBoz":http://www.bozboz.co.uk
+* *Eclipse Ski* "using Cufón for all headings":http://www.eclipseski.co.uk/ by "Web Design Brighton":http://www.bozboz.co.uk
 * *Egret Windows* "using cufón for headings":http://www.mountainamericajerky.com by "Denver SEO":http://www.seodenver.com
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *EpLister* "using cufón for nav and headings":http://www.eplister.com
@@ -46,7 +46,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *meowsk* "using cufón for headlines and nav":http://www.meowsk.com
 * *mitredata* "using cufón for main navigation":http://www.mitredata.co.uk
 * *Mountain America Jerky* "using cufón for almost all the text on the site!":http://www.mountainamericajerky.com  by "Katz Web Services, Inc.":http://www.katzwebservices.com
-* *MyVelo* "using Cufón for all headings, navigayion and sidebar":http://www.myvelo.co.uk/ by "BozBoz":http://www.bozboz.co.uk
+* *MyVelo* "using Cufón for all headings, navigayion and sidebar":http://www.myvelo.co.uk/ by "Brighton SEO":http://www.bozboz.co.uk/seo-brighton
 * *myWandtattoo* "mywandtattoo using cufón for headlines":http://www.mywandtattoo.de/
 * *Netsi1964* "Embeding custom fonts - Is it easy? Lets test 'cufón'":http://www.netsi.dk/showcases/cufon.html
 * *nSytes* "using cufón for nav":http://www.nSytes.com
