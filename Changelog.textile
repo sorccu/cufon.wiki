@@ -1,3 +1,7 @@
+h2. 1.03 <small>(in development)</small>
+
+[CHANGED] The generator now automatically whitelists the www-less form (e.g. example.org) of a domain as well even if only the www-form (e.g. www.example.org) was specified.
+
 h2. 1.02 <small>(Aug 5 2009)</small>
 
 [NEW] New CSS class: @cufon-ready@. Added to the root element right before the magic happens.
