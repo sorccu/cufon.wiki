@@ -30,6 +30,8 @@ h4. Using @Cufon.now()@ with Google Analytics
 </html>
 </code></pre>
 
+See __Special cases__ at [[Styling]] for alternative solutions.
+
 h2. @Cufon.refresh([selector, ..])@
 
 If given one or more selectors, repeats @Cufon.replace()@ calls with the matching selectors. Otherwise repeats all @Cufon.replace()@ calls. Useful if you've got Ajax content that needs Cufón, or if text size has changed.
