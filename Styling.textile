@@ -1,3 +1,17 @@
+h2. External style sheets
+
+You should define all external style sheets _before_ the cufón JavaScript files, like this:
+
+<pre>
+<code><link rel="stylesheet" type="text/css" href="style.css" />
+<script type="text/javascript" src="cufon-yui.js"></script>
+<script type="text/javascript" src="Frutiger_Lt_Std.font.js"></script></code>
+</pre>
+
+Doing this guarantees that the style sheet finishes loading before any attempts to replace text are made.
+
+h2. CSS properties
+
 Cufón supports most text-related CSS properties out-of-the-box, making Cufón-specific CSS rules completely unnecessary in most cases. However, extra care is sometimes needed with the following properties:
 
 h3. @font-size@
@@ -66,3 +80,5 @@ By default cufón will only apply @:hover@ effects to links. You can change this
 </pre>
 
 which would enable @:hover@ for @<strong>@ and @<em>@ as well. Nesting @:hover@-enabled elements is unrecommended and may lead to unpredictable results.
+
+__Note: if you experience "flicker" in Internet Explorer when hovering over links, make sure that the links "have layout":http://reference.sitepoint.com/css/haslayout. Probably the easiest way to do this is to set the Internet Explorer CSS @zoom@ property to 1, like this: @#nav a { zoom: 1 }@. It doesn't validate, though, so you might want to check the link for better solutions.__ 
