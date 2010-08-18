@@ -13,6 +13,12 @@ Cufón consists of two individual parts - a "font generator":generator, which co
 
 h3. The generator
 
+<div style="float: right; padding-left: 20px">
+
+!http://cufon.shoqolate.com/doc/Generation.png!
+
+</div>
+
 In reality the generator is little more than a web-based interface to "FontForge":fontforge. First, the generator builds a custom "FontForge script":fontforgescript based on user input and then runs it, saving the result as an "SVG":svg font. The SVG font is then parsed and SVG paths are converted to VML paths. This is a crucial step in achieving stellar performance in Internet Explorer, as it supports "VML":vml natively. The resulting document is then converted into "JSON":json with a mix of functional JavaScript. This has numerous advantages:
 
 # To include a font, you only need to load it with the standard @<script>@ tag as any other JavaScript file and it will be registered automatically
