@@ -10,6 +10,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Bj&oslash;rn Enki Web Design* "using cufón for headings and sub headings":http://www.bjornenki.com
 * *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
 * *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
+* *Cristian Grossi Illustrator* "Italian artist, replace portfolio headings and intro text":http://www.crixtian.it
 * *Cristina Andrade Shiatsu*  "cufon for headings":http://cristinandrade.com
 * *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
@@ -26,7 +27,6 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
 * *Jesse Dodds* "using cufón for headings":http://new.graphicdznr.com
 * *Katiliya* "using cufón for nav and headings":http://www.katiliya.com
-* *Kreativehouse Design* "Italian creative studio, replace portfolio headings and intro text":http://www.kreativehouse.it
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
 * *Le Moustachiste* "using cufón for nav, headings, titles (some undergoing hover behavior on parent link item)":http://www.lemoustachiste.com 
 * *Linklist*: "linkli.st":http://linkli.st
