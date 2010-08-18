@@ -41,6 +41,10 @@ Then, on line 6, we include the font that we got from Step 2. Nothing special he
 
 Then we get to the magic part. We want to replace all @<h1>@ elements in the document. And that's exactly what the tell cufón to do, with @Cufon.replace('h1')@. Nothing else is needed, cufón will use the CSS styles associated with the elements and determine what to do.
 
+Is it really that easy? For a simple case like this with only one font, yes! But sometimes you need more than one font, or other special functionality. Proceed to the next section to find out how.
+
+h2. Advanced example 1 - multiple fonts
+
 h3. Notes
 
 For simplicity, all examples use the HTML4 strict "doctype":http://www.w3.org/QA/2002/04/valid-dtd-list.html instead of an XHTML doctype. You may use any doctype you want as long as it doesn't trigger "Quirks mode":http://www.quirksmode.org/css/quirksmode.html. While cufón may work just fine in Quirks Mode, we are not sacrificing any development time for it.
