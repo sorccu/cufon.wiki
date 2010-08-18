@@ -1,6 +1,6 @@
 h2. 1.08 <small>(Sep 30 2009)</small>
 
-[FIXED] Fixed a bug that caused Cufon.refresh() (or multiple .replace() calls on the same element) to fail.
+[FIXED] Fixed a bug that caused Cufon.refresh() (or multiple .replace() calls on the same element) to fail in Opera.
 
 h2. 1.07 <small>(Sep 25 2009)</small>
 
