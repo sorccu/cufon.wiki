@@ -138,6 +138,20 @@ By default cufón will only apply @:hover@ effects to links (@<a>@). You can cha
 
 which would enable @:hover@ for @<strong>@ and @<em>@ as well. Nesting @:hover@-enabled elements is unrecommended and may lead to unpredictable results.
 
+To use different options (such as gradients or text shadows) on @:hover@, do this:
+
+<pre>
+<code>Cufon('h1', {
+	color: '-linear-gradient(red, blue)',
+	hover: {
+		textShadow: '2px 2px red',
+		color: '-linear-gradient(black, white)'
+	}
+});</code>
+</pre>
+
+See [[API]] for more details.
+
 h2. Special cases
 
 Sometimes you may wish to apply special styling to Cufón-enabled elements. Here's how:
