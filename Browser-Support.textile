@@ -1,4 +1,4 @@
-Cufón has been tested and fully works in the following browsers:
+h2. Cufón has been tested and fully works in the following browsers:
 
 * Internet Explorer 6 and 7
 * Mozilla Firefox 2+
@@ -6,9 +6,9 @@ Cufón has been tested and fully works in the following browsers:
 * Opera 9.5+
 * Google Chrome
 
-Additionally any reasonably recent Gecko and WebKit variant should work just fine.
+Any reasonably recent Gecko and WebKit variant should also work just fine. If not, we'd like to hear about it.
 
-Support for the following browsers is planned:
+h2. Support for the following browsers is planned:
 
 * Internet Explorer 5.5 - untested
 * Firefox 1.5 - untested
