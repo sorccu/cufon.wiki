@@ -31,6 +31,8 @@ h2. Step 3 - Replacing text
 </html>
 </pre>
 
-So what exactly happens here? First, on line 4, we include the "YUI compressed":http://developer.yahoo.com/yui/compressor/ version of cufón that you should always use.
+So what exactly happens here? First, on line 4, we include the "YUI compressed":http://developer.yahoo.com/yui/compressor/ version of cufón that you should always use. Then, on line 5, we include the font that we got from Step 2. Nothing special here, you include it just like you would any other JavaScript file. So far so good. Then we get to the magic part. We want to replace all @<h1>@ elements in the document. And that's exactly what the tell cufón to do, with @Cufon.replace('h1')@. Nothing else is needed, cufón will use the CSS styles associated with the element and determine what to do. Note that in this simple example we didn't include any stylesheets, which means that cufón will use the default values provided by the browser instead.
 
-Note: for simplicity, all examples use the HTML4 strict "doctype":http://www.w3.org/QA/2002/04/valid-dtd-list.html instead of an XHTML doctype. You may use any doctype you want as long as it doesn't trigger "Quirks mode":http://www.quirksmode.org/css/quirksmode.html. While cufón may work just fine in Quirks Mode, we are not sacrificing any development time for it.
+h3. Notes
+
+For simplicity, all examples use the HTML4 strict "doctype":http://www.w3.org/QA/2002/04/valid-dtd-list.html instead of an XHTML doctype. You may use any doctype you want as long as it doesn't trigger "Quirks mode":http://www.quirksmode.org/css/quirksmode.html. While cufón may work just fine in Quirks Mode, we are not sacrificing any development time for it.
