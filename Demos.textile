@@ -15,3 +15,4 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
+* *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
