@@ -49,7 +49,7 @@ h2(#faq-5). #5) There's a delay before anything is replaced. Can I get rid of it
 
 h3. Cause
 
-Delays can be caused by many things. The most common cross-browser delay causing issue is having external @<script>@s (the @src@ attribute is set) in @<body>@, such as Google Analytics and Vimeo / Twitter feeds. Internet Explorer on the other hand does not require anything special for a delay to appear, they come and go "just because". It's also possible that you page simply loads very slowly for some reason.
+Delays can be caused by many things. The most common cross-browser delay causing issue is having external @<script>@s (the @src@ attribute is set) in @<body>@. Even a single Google Analytics script or an embedded Vimeo video / Twitter feed can be enough to cause the issue. Internet Explorer on the other hand does not require anything special for a delay to appear, they come and go "just because". It's also possible that your page simply loads very slowly for some reason.
 
 h3. Solution
 
