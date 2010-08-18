@@ -100,7 +100,7 @@ For performance reasons @:hover@ is not enabled by default, which means that you
 });</code>
 </pre>
 
-By default cufón will only apply @:hover@ effects to links. You can change this with:
+By default cufón will only apply @:hover@ effects to links (@<a>@). You can change this with:
 
 <pre>
 <code>Cufon.replace('h1', {
@@ -110,5 +110,3 @@ By default cufón will only apply @:hover@ effects to links. You can change this
 </pre>
 
 which would enable @:hover@ for @<strong>@ and @<em>@ as well. Nesting @:hover@-enabled elements is unrecommended and may lead to unpredictable results.
-
-__Note: if you experience "flicker" in Internet Explorer when hovering over links, make sure that the links "have layout":http://reference.sitepoint.com/css/haslayout. Probably the easiest way to do this is to set the Internet Explorer CSS @zoom@ property to 1, like this: @#nav a { zoom: 1 }@. It doesn't validate, though, so you might want to check the link for better solutions.__ 
