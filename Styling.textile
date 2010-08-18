@@ -90,6 +90,10 @@ Values lower than 1.2 (which is usually the default) behave as if @line-height: 
 |_. Opera 9.5+ | %{color:green}works% | %{color:green}works% | %{color:red}no effect% | %{color:red}no effect% |
 |_. Chrome 1.0+ | %{color:green}works% | %{color:green}works% | %{color:red}no effect% | %{color:red}no effect% |
 
+h3. @opacity@
+
+Internet Explorer requires the element to be positioned (e.g. @position: relative@). Otherwise @opacity@ will have no effect on replaced text. __Note: might not work in Internet Explorer 8, we're looking for another workaround.__
+
 h3. @overflow@
 
 If the element that contains the replaced text (or any of its ancestors) has @overflow@ set to any other value than "visible", the replaced text may stay in place when the element in question is scrolled, just as if it had @position: fixed@ set. This is an "old":http://tagsoup.com/cookbook/css/fixed/, "known bug":http://www.cssplay.co.uk/layouts/fixed.html in Internet Explorer, often used to achieve a @position: fixed@ -like effect. You can get rid of this issue by setting the element with the overflow to @position: relative@.
