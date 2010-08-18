@@ -10,3 +10,4 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
+* *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
