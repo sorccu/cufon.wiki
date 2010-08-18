@@ -14,6 +14,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *EpLister* "using cufón for nav and headings":http://www.eplister.com
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
+* *Hubertus Book and Brand Design* "cufon for headings and titles":http://www.hubertus-design.ch/
 * *id3 (bangkok)* "using cufón for nav and headings":http://www.id3.co.th
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
 * *Katiliya* "using cufón for nav and headings":http://www.katiliya.com
