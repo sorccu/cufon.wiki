@@ -1,4 +1,4 @@
-h2. 1.10 <small>(in development)</small>
+h2. 1.06 <small>(Sep 17 2009)</small>
 
 [NEW] It's now possible to specify alternative options for the :hover state. In other words, you can now use a different gradient / textShadow with :hover.
 [FIXED] Fixed a Safari 3.0-specific unicode issue. Before this patch characters above unicode code point 255 may have been replaced with spaces instead.
