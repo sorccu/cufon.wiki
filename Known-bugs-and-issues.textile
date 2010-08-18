@@ -1,7 +1,6 @@
 h2. Known bugs
 
 * *Internet Explorer:* should you not call @Cufon.now()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
-* *Internet Explorer:* while replacing links (@<a>@) works just fine, you may run into cases where the mouse cursor flickers on hover. This is caused by the link "not having layout":http://reference.sitepoint.com/css/haslayout and can be fixed in your CSS (see the link for details). Cufón does not do this automatically for you, as our philosophy is to not interfere with the rest of the document.
 * *Internet Explorer:* @rgba()@ is only supported in textShadow.
 * *Firefox 1.5:* @rgba()@ colors are not supported at all.
 * *All:* If you use 'cufon' as the class you are replacing, you will get JS errors on Cufon.refresh()
