@@ -8,6 +8,7 @@ h3. Rendering
 
 * *All browsers:* @text-align: right@ and @justify@ may leave an unwanted gap, the size of one space character, to the right side of the text if the text spans over multiple lines.
 * *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
+* *Internet Explorer:* @letter-spacing@ does not work properly with the following units: _em_, _ex_, _%_.
 
 h2. Incomplete features
 
