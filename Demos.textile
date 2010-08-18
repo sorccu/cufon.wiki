@@ -1,12 +1,11 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
-* *Linklist*: "linkli.st":http://linkli.st
-* *Cristina Andrade Shiatsu*  "cufon for headings":http://cristinandrade.com
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *bed buzz* "using cufón for nav and headings":http://www.bed-buzz.com
 * *bedmgmt* "using cufón for nav and headings":http://www.bedmgmt.com
 * *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
 * *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
+* *Cristina Andrade Shiatsu*  "cufon for headings":http://cristinandrade.com
 * *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
@@ -20,6 +19,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
 * *Katiliya* "using cufón for nav and headings":http://www.katiliya.com
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
+* *Linklist*: "linkli.st":http://linkli.st
 * *LuckyNY* "using cufón on top of Flash":http://www.luckyny.com/
 * *Mark Wickens's blog* "using cufón to display characters from APL - mathematically oriented programming language":http://blog.wickensonline.co.uk
 * *MBE* "using cufón for titles (h1 and h2) - very simple and common example":http://www.mbe.ro/
