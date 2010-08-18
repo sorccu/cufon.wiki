@@ -1,4 +1,4 @@
-Use our "issue tracker":http://github.com/sorccu/cufon/issues to report new bugs.
+Use our "issue tracker":http://github.com/sorccu/cufon/issues to report new bugs. Also check there for other issues that may not have made it into these lists.
 
 h2. Known bugs
 
