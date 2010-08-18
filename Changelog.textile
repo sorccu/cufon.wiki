@@ -1,3 +1,8 @@
+h2. 1.10 <small>(in development)</small>
+
+[NEW] Slightly improved white-space handling by creating lists of elements to 
+ignore and elements with no text content. 
+
 h2. 1.04 <small>(Sep 13 2009)</small>
 
 [NEW] New option: autoDetect. Allows you to specify font-family in your CSS instead of using the fontFamily option. Does NOT work in Opera, disabled by default.
