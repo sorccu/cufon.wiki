@@ -12,6 +12,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
 * *Egret Windows* "using cufón for headings":http://www.mountainamericajerky.com by "Katz Web Design":http://www.katzwebdesign.net
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
+* *EpLister* "using cufón for nav and headings":http://www.eplister.com
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
 * *id3 (bangkok)* "using cufón for nav and headings":http://www.id3.co.th
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
