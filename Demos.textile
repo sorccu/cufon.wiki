@@ -11,6 +11,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *bedsupperclub* "using cufón for headings & nav, @font-face for body copy. Roman and Thai scripts":http://www.bedsupperclub.com 
 * *Bj&oslash;rn Enki Web Design* "using cufón for headings and sub headings":http://www.bjornenki.com
 * *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
+* *BozBoz* "using Cufón for all headings":http://www.bozboz.co.uk/ by "Web Design Brighton":http://www.bozboz.co.uk
 * *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
 * *Colchester Free Festival* "Cufon used for countdown page, auto refreshes font on change":http://www.colchesterfreefestivalc.o.uk
 * *Cristian Grossi Illustrator* "Italian artist, replace portfolio headings and intro text":http://www.crixtian.it
@@ -73,7 +74,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *TwoFoot Creative* "using cufón for headings":http://twofootcreative.com/
 * *Viva España* "cufon for headings and some intro text":http://vivaespana.antpaw.org
 * *Wina&Sery* "using cufón for headlines and naviation":http://www.winaisery.pl/
-* *Web Design Brighton* "using Cufón for all headings":http://www.bozboz.co.uk/
+
 * *Zendesk* "using cufón for headings":http://www.zendesk.com
 * *Zack Herrera Photo* "using cufón for headings, navigation and small amounts of dynamic text":http://www.zackherreraphoto.com
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
