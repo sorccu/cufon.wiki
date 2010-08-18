@@ -152,7 +152,7 @@ To use different options (such as gradients or text shadows) on @:hover@, do thi
 
 See [[API]] for more details.
 
-h2. Special cases
+h2(#jump-special-cases). Special cases
 
 Sometimes you may wish to apply special styling to Cufón-enabled elements. Here's how:
 
