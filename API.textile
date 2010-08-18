@@ -30,9 +30,11 @@ h4. Using @Cufon.now()@ with Google Analytics
 </html>
 </code></pre>
 
-h2. @Cufon.refresh()@
+h2. @Cufon.refresh([selector, ..])@
 
-Repeats all @Cufon.replace()@ calls. Useful if you've got Ajax content that needs Cufón, or if text size has changed.
+If given one or more selector, repeats @Cufon.replace()@ calls with the matching selectors. Otherwise repeats all @Cufon.replace()@ calls. Useful if you've got Ajax content that needs Cufón, or if text size has changed.
+
+Remembers options that were used with the original @Cufon.replace()@ call.
 
 h4. Replacing Ajax content with MooTools
 
@@ -42,6 +44,19 @@ h4. Replacing Ajax content with MooTools
 h4. Replacing Ajax content with jQuery
 
 <pre><code>$('selector').load('/feed', Cufon.refresh);
+</code></pre>
+
+h4. Refreshing a limited selection
+
+<pre><code>Cufon.replace('h1', {
+	textShadow: '1px 1px rgba(0, 0, 0, 0.2)'
+});
+
+// ..
+
+$('#page').load('content.html', function() {
+	Cufon.refresh('h1');
+});
 </code></pre>
 
 h2. @Cufon.replace(selector[, options])@
