@@ -1,4 +1,4 @@
-h2. Known bugs
+h2. Known bugs and styling issues
 
 * *All browsers:* @text-align: justify@ is equal to @text-align: left@
 * *All browsers:* @line-height@ does not work as expected under non-strict doctypes.
