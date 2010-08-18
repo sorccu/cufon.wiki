@@ -7,10 +7,10 @@ h3. Generator
 h3. Rendering
 
 * *All browsers:* @text-align: right@ and @justify@ may leave an unwanted gap, the size of one space character, to the right side of the text if the text spans over multiple lines.
-* *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
 * *All browsers:* @line-height@ does not work as expected under non-strict doctypes.
-* *Firefox 1.5:* @rgba()@ colors are not supported at all.
+* *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
 * *Internet Explorer:* @rgba()@ is only supported in textShadow.
+* *Firefox 1.5:* @rgba()@ colors are not supported at all.
 * *Firefox 1.5-2.0:* you must use a strict doctype.
 
 h2. Incomplete features
