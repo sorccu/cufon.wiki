@@ -15,7 +15,17 @@ Load a JavaScript framework or a stand-alone selector engine before Cuf√≥n. Cuf√
 
 For a more light-weight solution you can use a stand-alone selector engine. We recommend "Sizzle":http://sizzlejs.com/.
 
-h2. Q2. Some characters do not show up at all
+h2. Q2. I can't get my custom font to show up!
+
+h3. Cause
+
+Either your paths (@<script src="..">@) are wrong or you're trying to use a domain-restricted font on a domain it was not meant to be used with.
+
+h3. Solution
+
+Double-check your paths and make sure you've whitelisted the correct domains. If in doubt, try generating the font with no restrictions at all (just remember to add them back later). If everything works after that you probably forgot to whitelist the correct domain (or you simply mistyped it).
+
+h2. Q3. Some characters do not show up at all!
 
 h3. Cause
 
