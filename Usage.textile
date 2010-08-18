@@ -28,7 +28,7 @@ h2. Step 3 - Replacing text
 		</script>
 	</head>
 	<body>
-		<h1>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</h1>
+		<h1>This text will be shown in Frutiger LT Std.</h1>
 	</body>
 </html>
 </pre>
@@ -39,13 +39,37 @@ So what exactly happens here?
 
 First, on line 5, we include the "YUI compressed":http://developer.yahoo.com/yui/compressor/ version of cufón that you should always use. 
 
-Then, on line 6, we include the font that we got from Step 2. Nothing special here, you include it just like you would any other JavaScript file. So far so good.
+Then, on line 6, we include the font that we converted in Step 2. Nothing special here, you include it just like you would any other JavaScript file. So far so good.
 
 Then we get to the magic part. We want to replace all @<h1>@ elements in the document. And that's exactly what the tell cufón to do, with @Cufon.replace('h1')@. Nothing else is needed, cufón will use the CSS styles associated with the elements and determine what to do.
 
 Is it really that easy? For a simple case like this with only one font, yes! But sometimes you need more than one font, or other special functionality. Proceed to the next section to find out how.
 
 h2. Advanced example 1 - multiple fonts
+
+So, you need multiple fonts. That is fine! You only need to specify which font you want to use and you're set:
+
+<pre>
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
+   "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+	<head>
+		<script src="cufon-yui.js" type="text/javascript"></script>
+		<script src="Frutiger_LT_Std_400.font.js" type="text/javascript"></script>
+		<script src="Myriad_Pro_400.font.js" type="text/javascript"></script>
+		<script type="text/javascript">
+			Cufon.replace('h1', { fontFamily: 'Frutiger LT Std' });
+			Cufon.replace('h2', { fontFamily: 'Myriad Pro' });
+		</script>
+	</head>
+	<body>
+		<h1>This text will be shown in Frutiger LT Std.</h1>
+		<h2>This text will be shown in Myriad Pro.</h2>
+	</body>
+</html>
+</pre>
+
+If not specified, cufón will use the font that was loaded last (in this case it would be Myriad Pro). This is why in the basic example there was no need to specify the font.
 
 h3. Notes
 
