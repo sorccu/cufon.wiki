@@ -100,7 +100,11 @@ If the element that contains the replaced text (or any of its ancestors) has @ov
 
 h3. @text-shadow@
 
-Partially supported. Due to lack of native support in many browsers, this value cannot be read from CSS, and must be specified as an option instead. Offsets defined in units other than pixels are not supported, neither is blur. "Examples":http://cufon.shoqolate.com/examples/text-shadow.html
+Partially supported. Due to lack of native support in many browsers, this value cannot be read from CSS, and must be specified as an option instead. Offsets defined in units other than pixels are not supported, neither is blur. "Here are a few examples.":http://cufon.shoqolate.com/examples/text-shadow.html
+
+h3. @visibility@
+
+You can't use @visibility: hidden@ with elements containing Cufónized text in Internet Explorer 8 unless you set it after calling @Cufon.replace()@. In other words, @visibility@ must not be @hidden@ when @Cufon.replace()@ is called. Other than that it is fine. There are no problems with @display: none@.
 
 h3. @word-spacing@
 
