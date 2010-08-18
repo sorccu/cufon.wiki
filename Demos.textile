@@ -1,2 +1,4 @@
-<b>Basic Example</b>
-I have created a live demo whilst playing with Cufon, this demonstrates the basic functionality, as per the guidelines on the wiki. Please find it available here, "Basic example":http://www.squaresphere.co.uk/cufon_test/ to see the code simply view source on the page.
+Here you can find some examples submitted by our users. Feel free to add your own!
+
+__From **David**:__
+bq. I have created a live demo whilst playing with Cufon, this demonstrates the basic functionality, as per the guidelines on the wiki. Please find it available here, "Basic example":http://www.squaresphere.co.uk/cufon_test/ to see the code simply view source on the page.
