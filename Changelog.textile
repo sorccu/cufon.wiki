@@ -1,6 +1,7 @@
 h2. 1.04 <small>(in development)</small>
 
 [NEW] New option: autoDetect. Allows you to specify font-family in your CSS instead of using the fontFamily option. Does NOT work in Opera, disabled by default.
+[FIXED] Using a restricted font in a non-whitelisted domain no longer causes text to completely disappear, the custom font just won't show up (i.e. nothing is done). Fixes potential issues with Google translate, Babelfish etc.
 
 h2. 1.03 <small>(Aug 25 2009)</small>
 
