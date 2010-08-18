@@ -16,7 +16,7 @@ __Note: some PostScript font files contain bitmap versions of the font. There's 
 
 h3. If you're on Windows
 
-__This section is not ready yet.__
+You're screwed.
 
 h3. If you're on Linux/Unix/BSD
 
