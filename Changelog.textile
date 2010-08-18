@@ -1,7 +1,8 @@
-h2. 1.09 <small>(in development)</small>
+h2. 1.09 <small>(Oct 13 2009)</small>
 
 [FIXED] Domain checks are now case-insensitive. Apparently Safari does not automatically convert hostnames to lowercase in links you click on. Thanks Bryan!
 [FIXED] Generator: copying and pasting font names with tabs or other useless whitespace characters should no longer make things difficult to use.
+[FIXED] Fixed an error in kerning calculation (bug introduced in 1.04). Fonts need not be converted again. Thanks Chris!
 
 h2. 1.08 <small>(Sep 30 2009)</small>
 
