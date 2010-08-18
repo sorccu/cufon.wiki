@@ -11,4 +11,4 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
 * *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
-* *SOUND Phuket* "using cufón for nav and headings, including jQuery accordion headers":http://www.soundphuket.com
+* *SOUND Phuket* "using cufón for nav and headings":http://www.soundphuket.com
