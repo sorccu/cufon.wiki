@@ -1,4 +1,8 @@
-Cufón supports most text-related CSS properties out-of-the-box. However, extra care is sometimes needed with the following properties:
+Cufón supports most text-related CSS properties out-of-the-box, making cufón-specific CSS rules completely unnecessary in most cases. However, extra care is sometimes needed with the following properties:
+
+h3. @font-size@
+
+Due to differences in the way browsers report computed CSS values, the size of the replaced text may vary by one pixel. This is usually very hard to see, but in case you need absolute control you may specify a pixel value instead, either in the CSS file itself or as a configuration setting.
 
 h3. @line-height@
 
