@@ -5,5 +5,5 @@ h2. Table of contents
 * [[Usage]] - how to use?
 * [[Styling]] - special cases and gotchas
 * [[Known bugs and issues]] - problems? see here first.
-* [[Trouble with font files]] - can't convert a file?
+* [[Trouble with font files]] - can't convert a file? try these instructions.
 * [[Links]] - related projects
