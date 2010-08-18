@@ -87,7 +87,7 @@ h3. Options
 @options@ is a JavaScript object containing special instructions for Cufón. The options are listed below.
 
 |_. Option |_. Description |_. Possible values |_. Default value |
-|_. autoDetect | If true, font-family is read from CSS instead of using the fontFamily option. Does not work in Opera, which is why the option is disabled by default. <small>(since: 1.04)</small> | true, false | *false* |
+|_. autoDetect | If true, font-family is read from CSS instead of the fontFamily option. Does not work in Opera, which is why the option is disabled by default. <small>(since: 1.04)</small> | true, false | *false* |
 |_. color | The color of the text. Defined in CSS, unless you're using gradients (see [[Styling]] for more information). | 'red', '#f62315', .. | __Defined in CSS__ |
 |_. fontFamily | The name of the font you'd like to use. Defaults to the name of the font that was loaded last (i.e. last @<script>@). | __Name of any loaded font__ | __The name of the last font__ |
 |_. fontSize | The size of the font. Defined in CSS, *you should not touch this value*. Only use pixel values if you do. | '14px', '24px', '72px', .. | __Defined in CSS__ |
