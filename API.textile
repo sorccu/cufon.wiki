@@ -100,7 +100,7 @@ h3. Options
 |_. selector | The selector engine to use. Defaults to the selector engine of whatever framework you're using, or @document.getElementsByTagName@ otherwise. | __JavaScript function__ | __Provided by the JS framework__ |
 |_. separate | How to separate pieces of text. By default each word is considered a unit of its own, which works well with multi-line text. 'none' is only suitable for single lines of text. | 'words', 'none' or 'characters' | *'words'* |
 |_. textShadow | Renders text shadows. See [[Styling]] for examples. Can be defined in CSS but many browsers do not support it. | '1px 1px #000', .. | *'none'* |
-|_. textTransform | How to transform the text. Defined in CSS. Note: 'capitalize' is not supported yet! | 'uppercase', 'lowercase', 'none' | __Defined in CSS__ |
+|_. textTransform | How to transform the text. Defined in CSS. | 'uppercase', 'lowercase', 'capitalize', 'none' | __Defined in CSS__ |
 
 h4. Using options with @Cufon.replace()@
 
