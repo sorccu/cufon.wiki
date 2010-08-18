@@ -12,7 +12,6 @@ h3. Rendering
 * *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
 * *Internet Explorer:* while replacing links (@<a>@) works just fine, you may run into cases where the mouse cursor flickers on hover. This is caused by the link "not having layout":http://reference.sitepoint.com/css/haslayout and can be fixed in your CSS (see the link for details). Cufón does not do this automatically for you, as our philosophy is to not interfere with the rest of the document.
 * *Internet Explorer:* @rgba()@ is only supported in textShadow.
-* *Internet Explorer 6:* there have been some cases where, at times, the last replaced word in the whole document may not show up. If this happens, horizontal scrollbars may also appear. This bug is currently our highest priority and will be fixed soon.
 * *Firefox 1.5:* @rgba()@ colors are not supported at all.
 * *Firefox 1.5 and 2.0:* you *must* use a strict doctype.
 
