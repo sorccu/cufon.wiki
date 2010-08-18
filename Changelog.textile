@@ -1,7 +1,8 @@
-h2. 1.10 <small>(in development)</small>
+h2. 1.05 <small>(Sep 16 2009)</small>
 
 [NEW] Slightly improved white-space handling by creating lists of elements to ignore and elements with no text content. 
 [NEW] @<span>@ elements are no longer used at all, which means that you don't have to be extra careful with your own @<span>@ elements anymore.
+[NEW] The generator now embeds the original font's copyright notice to the files it creates.
 [FIXED] There should no longer be any unwanted empty space after @<br />@.
 
 h2. 1.04 <small>(Sep 13 2009)</small>
