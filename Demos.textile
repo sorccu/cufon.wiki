@@ -12,6 +12,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
+* *Wina&Sery* "using cufón for headlines and naviation":http://www.winaisery.pl/
 * *MBE* "using cufón for titles (h1 and h2) - very simple and common example":http://www.mbe.ro/
 * *Mountain America Jerky* "using cufón for almost all the text on the site!":http://www.mountainamericajerky.com
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
@@ -21,5 +22,3 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
 * *SOUND Phuket* "using cufón for nav and headings":http://www.soundphuket.com
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
-* "Language Tutors Melbourne":http://languagetutors.com.au *using cufón for h1 tags*
-* "Cultivate web design Melbourne":http://cultivatewebdesign.com.au *using cufón for titles*
