@@ -4,12 +4,12 @@ h2. Known bugs
 * *Internet Explorer:* while replacing links (@<a>@) works just fine, you may run into cases where the mouse cursor flickers on hover. This is caused by the link "not having layout":http://reference.sitepoint.com/css/haslayout and can be fixed in your CSS (see the link for details). Cufón does not do this automatically for you, as our philosophy is to not interfere with the rest of the document.
 * *Internet Explorer:* @rgba()@ is only supported in textShadow.
 * *Firefox 1.5:* @rgba()@ colors are not supported at all.
-* *Chrome 1:* text with opacity &lt; 1 has a white matte, looks funny against any background other than white. (probably browser issue as Chrome 2 is happy)
 
 h2. Known issues that will likely not be fixed
 
 * *All browsers:* @text-align: justify@ is equal to @text-align: left@
 * *All browsers:* @line-height@ may not behave as expected under non-strict doctypes.
+* *Google Chrome 1.0:* text with opacity of less than 100% may have white edges. This is a "known bug":http://code.google.com/p/chromium/issues/detail?id=559 in Chromium.
 
 h2. Incomplete features
 
