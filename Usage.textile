@@ -55,6 +55,8 @@ Unfortunately one problem remains with Internet Explorer. In most cases, there i
 
 And the delay is gone.
 
+__Note: This step will hopefully become obsolete in the future.__
+
 h2. Using multiple fonts
 
 So, you need multiple fonts. That is fine! You only need to specify which font you want to use and you're set:
