@@ -12,7 +12,7 @@ Also, should you use a non-strict doctype, @line-height@ may not behave correctl
 
 h3. @text-shadow@
 
-Partially supported. Offsets defined in units other than pixels are not supported, neither is blur. "Examples":http://cufon.shoqolate.com/examples/text-shadow.html
+Partially supported. Due to lack of native support in many browsers, this value cannot be read from CSS, and must be specified as an option instead. Offsets defined in units other than pixels are not supported, neither is blur. "Examples":http://cufon.shoqolate.com/examples/text-shadow.html
 
 h3. @word-spacing@
 
