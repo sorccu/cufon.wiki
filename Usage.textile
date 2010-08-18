@@ -1,16 +1,14 @@
 Cufón has been designed with developers in mind. Therefore the API is simple and configuration is usually not needed at all, as most of the needed information is provided by CSS style sheets.
 
-Note: for simplicity, all examples use a HTML4 "doctype":http://www.w3.org/QA/2002/04/valid-dtd-list.html instead of an XHTML doctype. You may use any doctype you want as long as it doesn't trigger "Quirks mode":http://www.quirksmode.org/css/quirksmode.html. 
-
-h2. Step 1. Get cufón!
+h2. Step 1 - Get cufón!
 
 It is highly recommended that you always use the "YUI-compressed":http://developer.yahoo.com/yui/compressor/ version of cufón, available from the "cufón website":http://cufon.shoqolate.com/generate/.
 
 __Should you experience problems or if you just want to poke around a little, you may also use the "uncompressed version":http://github.com/sorccu/cufon/tree/master/js/cufon.js, available from GitHub.__
 
-h2. Step 2. Generate a font
+h2. Step 2 - Generate a font
 
-h2. Step 3. Replacing text
+h2. Step 3 - Replacing text
 
 <pre>
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
@@ -30,3 +28,5 @@ h2. Step 3. Replacing text
 </pre>
 
 So what exactly happens here? First, on line 4, we include the "YUI compressed":http://developer.yahoo.com/yui/compressor/ version of cufón that you should always use.
+
+Note: for simplicity, all examples use the HTML4 strict "doctype":http://www.w3.org/QA/2002/04/valid-dtd-list.html instead of an XHTML doctype. You may use any doctype you want as long as it doesn't trigger "Quirks mode":http://www.quirksmode.org/css/quirksmode.html. While cufón may work just fine in Quirks Mode, we are not sacrificing any development time for it.
