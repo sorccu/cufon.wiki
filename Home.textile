@@ -5,6 +5,7 @@ h2. Table of contents
 * [[Usage]] - how to use?
 * [[API]] - the complete guide
 * [[Styling]] - special cases and gotchas
+* [[Changelog]] - what's new?
 * [[Known bugs and issues]] - problems? see here first.
 * "Issue tracker":http://github.com/sorccu/cufon/issues - found a bug? report it here.
 * [[Trouble with font files]] - can't convert a file? try these instructions.
