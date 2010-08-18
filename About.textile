@@ -11,6 +11,8 @@ h2. So, how does it work?
 
 Cufón consists of two individual parts - a "font generator":generator, which converts fonts to a proprietary format and a rendering engine written in "JavaScript":javascript.
 
+h3. Generator
+
 In reality the generator is little more than a web-based interface to "FontForge":fontforge. First, the generator builds a custom "FontForge script":fontforgescript based on user input and then runs it, saving the result as an "SVG":svg font. The SVG font is then parsed and SVG paths are converted to VML paths. This is a crucial step in achieving stellar performance in Internet Explorer, as it supports "VML":vml natively. The resulting document is then converted into "JSON":json with a mix of functional JavaScript. This has numerous advantages:
 
 # To include a font, you only need to load it with the standard @<script>@ tag as any other JavaScript file and it will be registered automatically
@@ -20,7 +22,9 @@ In reality the generator is little more than a web-based interface to "FontForge
 
 The process is then repeated for the rest of the fonts given to the generator (if any) and the resulting JavaScript file is sent back to the client with a distinctive filename.
 
-The renderer, on the other hand, is a bit more complicated. It consists of 3 parts - a Core, which provides the API and common functionality, and two rendering engines. The other one renders VML shapes and is used for Internet Explorer (it supports VML from version 5.5), while the other one uses the widely supported "HTML5":html5 "@<canvas>@":canvas element. Due to the path data already being VML, little work is needed in the VML engine. The canvas engine, however, must convert all paths to the corresponding sets of drawing commands provided by the canvas API. This turned out to be somewhat tricky at first, but a solution was found after two complete rewrites in the form of code generation and caching, resulting in a very fast renderer.
+h3. Renderer
+
+The renderer is a bit more complicated. It consists of 3 parts - a Core, which provides the API and common functionality, and two rendering engines. The other one renders VML shapes and is used for Internet Explorer (it supports VML from version 5.5), while the other one uses the widely supported "HTML5":html5 "@<canvas>@":canvas element. Due to the path data already being VML, little work is needed in the VML engine. The canvas engine, however, must convert all paths to the corresponding sets of drawing commands provided by the canvas API. This turned out to be somewhat tricky at first, but a solution was found after two complete rewrites in the form of code generation and caching, resulting in a very fast renderer.
 
 "Inline SVG":inlinesvg was also considered but quickly turned down due to it being surprisingly slow in the few browsers that actually support it properly.
 
