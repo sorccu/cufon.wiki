@@ -1,19 +1,20 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
-* *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
-* *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
-* *LastTweet* "using cufón for content":http://www.lasttweet.com/
-* *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
-* *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
+* *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *bed buzz* "using cufón for nav and headings":http://www.bed-buzz.com
 * *bedmgmt* "using cufón for nav and headings":http://www.bedmgmt.com
-* *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
-* *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
-* *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
+* *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
+* *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
 * *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
-* *SOUND Phuket* "using cufón for nav and headings. line-height issues fixed with css and jQuery":http://www.soundphuket.com
-* *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
-* *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
-* *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
-* "*Mountain America Jerky*":http://www.mountainamericajerky.com using cufón for almost all the text on the site!
+* *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
+* *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
+* *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
+* *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
+* *Inkreel* "the portfolio of interactive designer Rod Boe":http://www.inkreel.com/
+* *LastTweet* "using cufón for content":http://www.lasttweet.com/
+* *Mountain America Jerky* "using cufón for almost all the text on the site!":http://www.mountainamericajerky.com
+* *SilQ* "using cufón for nav and headings":http://www.silqbkk.com
+* *Sitemakers* "using cufón for nav and headings":http://www.sitemakers.co.uk
+* *SOUND Phuket* "using cufón for nav and headings. line-height issues fixed with css and jQuery":http://www.soundphuket.com
+* *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
