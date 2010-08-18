@@ -20,6 +20,7 @@ h2. 1.10 <small>(in development)</small>
 [FIXED] A glyph for the space character is now always included (and this time with correct width, too).
 [FIXED] A few generator layout fixes for Internet Explorer. Wasn't really planning on ever doing this but oh well.
 [FIXED] Font-size: 0 no longer causes errors.
+[FIXED] Fixed text-transform: capitalize with accented characters.
 
 h2. 1.09 <small>(Oct 13 2009)</small>
 
