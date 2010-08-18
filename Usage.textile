@@ -60,7 +60,7 @@ Unfortunately one problem remains with Internet Explorer. In most cases, there i
 <script type="text/javascript"> Cufon.now(); </script>
 </pre>
 
-And the delay is gone.
+And the delay is gone. For a more in-depth example, see [[API]].
 
 __Note: This step will hopefully become obsolete in the future.__
 
