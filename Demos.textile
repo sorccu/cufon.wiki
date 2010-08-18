@@ -1,4 +1,6 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
+
+* *Ships and Trips Travel* "Cufon used with AJAX/jQuery/PHP/MySQL to dynamically update text for feature rotator and specials":http://www.shipsandtripstravel.com
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *Adobe* "Adobe TV and Adobe developer connection use cufón":http://tv.adobe.com
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
