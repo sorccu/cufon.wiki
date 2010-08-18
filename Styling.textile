@@ -1,11 +1,11 @@
 h2. External style sheets
 
-You should load all external style sheets _before_ the cufón JavaScript files, like this:
+You should load all external style sheets _before_ the Cufón JavaScript files, like this:
 
 <pre>
 <code><link rel="stylesheet" type="text/css" href="style.css" />
 <script type="text/javascript" src="cufon-yui.js"></script>
-<script type="text/javascript" src="Frutiger_Lt_Std.font.js"></script></code>
+<script type="text/javascript" src="Frutiger_LT_Std.font.js"></script></code>
 </pre>
 
 Doing this guarantees that the style sheet finishes loading before any attempts to replace text are made.
@@ -126,3 +126,29 @@ By default cufón will only apply @:hover@ effects to links (@<a>@). You can cha
 </pre>
 
 which would enable @:hover@ for @<strong>@ and @<em>@ as well. Nesting @:hover@-enabled elements is unrecommended and may lead to unpredictable results.
+
+h2. Special cases
+
+Sometimes you may wish to apply special styling to Cufón-enabled elements. Here's how:
+
+h3. @cufon-active@
+
+This class name is added to the root element (usually @<html>@) when Cufón is both supported and used. A possible use case may be to set a larger @font-size@:
+
+<pre>
+<code>.cufon-active h1 { /* for Cufon.replace('h1') */
+	font-size: 3em;
+}</code>
+</pre>
+
+h3. @cufon-loading@
+
+Similar to @cufon-active@, but only available when the document and/or CSS style sheets are still loading. This makes it possible to hide elements while they're still waiting for their turn to be processed:
+
+<pre>
+<code>.cufon-loading h1 { /* for Cufon.replace('h1') */
+	visibility: hidden !important;
+}</code>
+</pre>
+
+As soon as everything's up and running @cufon-loading@ is removed from the root element and things become visible again.
