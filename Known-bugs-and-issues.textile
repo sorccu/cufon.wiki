@@ -1,12 +1,15 @@
-h2. Known bugs and styling issues
+h2. Known bugs
 
-* *All browsers:* @text-align: justify@ is equal to @text-align: left@
-* *All browsers:* @line-height@ does not work as expected under non-strict doctypes.
-* *Internet Explorer:* should you not call @Cufon.DOM.ready()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
+* *Internet Explorer:* should you not call @Cufon.now()@ just before the closing @</body>@ tag, there might be a short, visible delay before the text is replaced.
 * *Internet Explorer:* while replacing links (@<a>@) works just fine, you may run into cases where the mouse cursor flickers on hover. This is caused by the link "not having layout":http://reference.sitepoint.com/css/haslayout and can be fixed in your CSS (see the link for details). Cufón does not do this automatically for you, as our philosophy is to not interfere with the rest of the document.
 * *Internet Explorer:* @rgba()@ is only supported in textShadow.
 * *Firefox 1.5:* @rgba()@ colors are not supported at all.
 * *Firefox 1.5 and 2.0:* you *must* use a strict doctype.
+
+h2. Known issues that will likely not be fixed
+
+* *All browsers:* @text-align: justify@ is equal to @text-align: left@
+* *All browsers:* @line-height@ may not behave as expected under non-strict doctypes.
 
 h2. Incomplete features
 
