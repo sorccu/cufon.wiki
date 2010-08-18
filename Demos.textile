@@ -1,6 +1,5 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
-* *Kreativehouse Design* "Italian creative studio, replace portfolio headings and intro text":http://www.kreativehouse.it
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *bed buzz* "using cufón for nav and headings":http://www.bed-buzz.com
 * *bedmgmt* "using cufón for nav and headings":http://www.bedmgmt.com
@@ -19,6 +18,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *id3 (bangkok)* "using cufón for nav and headings":http://www.id3.co.th
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
 * *Katiliya* "using cufón for nav and headings":http://www.katiliya.com
+* *Kreativehouse Design* "Italian creative studio, replace portfolio headings and intro text":http://www.kreativehouse.it
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
 * *Linklist*: "linkli.st":http://linkli.st
 * *LuckyNY* "using cufón on top of Flash":http://www.luckyny.com/
