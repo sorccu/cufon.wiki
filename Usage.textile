@@ -8,6 +8,10 @@ __Should you experience problems or if you just want to poke around a little, yo
 
 h2. Step 2 - Generate a font
 
+You may use the "generator at our website":http://cufon.shoqolate.com/generate/ or run a copy of your own. If you plan on the latter option you're probably clever enough to figure out how to get it running - "the source":http://github.com/sorccu/cufon/tree/master is available from GitHub. 
+
+__Using the generator should be pretty straightforward, but ideas that enhance usability are always welcome. Please use "our Google Group":http://groups.google.com/group/cufon for that.__
+
 h2. Step 3 - Replacing text
 
 <pre>
