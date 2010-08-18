@@ -1,0 +1,7 @@
+h2. 1.02 <small>(in development)</small>
+
+[NEW] New CSS class: @cufon-ready@. Added to the root element right before the magic happens.
+
+h2. 1.01 <small>(Jul 24 2009)</small>
+
+[NEW] First release with a version number.
