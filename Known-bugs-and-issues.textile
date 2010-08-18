@@ -17,7 +17,6 @@ h2. Incomplete features
 h2. Missing features
 
 * @word-spacing@ is currently unimplemented.
-* @:hover@ support is yet to be implemented, but is planned for inclusion ASAP. 
 * Text selection: until we find a solution that works in Opera, this feature will not be added. We have solutions for other browsers.
 
 h2. Planned features
