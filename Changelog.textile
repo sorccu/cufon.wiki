@@ -11,6 +11,7 @@ h2. 1.10 <small>(in development)</small>
 [FIXED] Enabled copy/paste in WebKit again.
 [FIXED] VML gradients now more closely match @<canvas>@ gradients. You most likely won't be able to tell the difference unless you've been using extremely large font sizes.
 [FIXED] Hover now works more reliably with links that are right next to window frame. Thanks Hannu!
+[FIXED] Apparently IE8 sometimes returns font-size / line-height / word-spacing as a number instead of a string. Shouldn't cause problems anymore.
 
 h2. 1.09 <small>(Oct 13 2009)</small>
 
