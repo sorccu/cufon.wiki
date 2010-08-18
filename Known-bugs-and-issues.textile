@@ -1,9 +1,5 @@
 h2. Known bugs
 
-h3. Generator
-
-* Certain glyphs in some fonts cannot be selected without including all glyphs. It seems that this may be a bug in FontForge itself. We are looking for a workaround.
-
 h3. Rendering
 
 * *All browsers:* @text-align: justify@ is equal to @text-align: left@
