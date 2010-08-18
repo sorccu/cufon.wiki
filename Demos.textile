@@ -14,7 +14,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Cristian Grossi Illustrator* "Italian artist, replace portfolio headings and intro text":http://www.crixtian.it
 * *Cristina Andrade Shiatsu*  "cufon for headings":http://cristinandrade.com
 * *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
-* *Cute Bingo* "using cufón for navigation":http://www.cutebingo.co.uk/
+* *Cute Bingo* "using cufón for navigation":http://www.cutebingo.co.uk/ by "Sydney SEO":http://www.searchmatters.com.au
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
 * *Design Experience Project* "cufon used in header and navigation":http://www.designexperienceproject.com
@@ -26,7 +26,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Flash games* "using cufon for intro text with 'INFECTED' font":http://www.flash-games31.com
 * *GERUWEB* "using cufón for h2 headlines":http://www.wir-wollen-ins-web.de
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
-* *iamseo* "using cufón for nav, logo and headings":http://www.iamseo.org
+* *iamseo* "using cufón for nav, logo and headings":http://www.iamseo.org by "Sydney SEO":http://www.searchmatters.com.au
 * *id3 (bangkok)* "using cufón for nav and headings":http://www.id3.co.th
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
 * *Jesse Dodds* "using cufón for headings":http://new.graphicdznr.com
