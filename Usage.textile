@@ -41,11 +41,21 @@ First, on line 5, we include the "YUI compressed":http://developer.yahoo.com/yui
 
 Then, on line 6, we include the font that we converted in Step 2. Nothing special here, you include it just like you would any other JavaScript file. So far so good.
 
-Then we get to the magic part. We want to replace all @<h1>@ elements in the document. And that's exactly what the tell cufón to do, with @Cufon.replace('h1')@. Nothing else is needed, cufón will use the CSS styles associated with the elements and determine what to do.
+Then we get to the magic part. We want to replace all @<h1>@ elements in the document. And that's exactly what the tell cufón to do, with @Cufon.replace('h1')@. Nothing else is needed, cufón will use the CSS associated with the elements and determine what to do.
 
-Is it really that easy? For a simple case like this with only one font, yes! But sometimes you need more than one font, or other special functionality. Proceed to the next section to find out how.
+__Tip: Using a JavaScript framework, such as jQuery, MooTools or Prototype? Great! As long as cufón is included *after* your framework, you can take advantage of the selectors provided by it. For example, Cufon.replace('#content > h1:first-child') would work just fine.__
 
-h2. Advanced example 1 - multiple fonts
+h2. Step 4 - Making Internet Explorer behave
+
+Unfortunately one problem remains with Internet Explorer. In most cases, there is a short but visible delay before the text is replaced. You can avoid this issue by inserting the following snippet right before the closing @</body>@ tag:
+
+<pre>
+<script type="text/javascript"> Cufon.DOM.ready(); </script>
+</pre>
+
+And the delay is gone.
+
+h2. Using multiple fonts
 
 So, you need multiple fonts. That is fine! You only need to specify which font you want to use and you're set:
 
