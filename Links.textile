@@ -1,0 +1,5 @@
+h2. Related projects
+
+* "Myanmar Unicode Support":http://www.thanlwinsoft.org/ThanLwinSoft/MyanmarUnicode/WebDevelopers/myWebEg.php by *ThanLwinsoft* - probably the first one to use this idea. From 2005.
+* "typeface.js":http://typeface.neocracy.org/ by *David Chester* - a project very similar to cufón.
+* "strokeText.js":http://www.netzgesta.de/dev/text/ by *Christian Effenberger* - focused on text effects.
