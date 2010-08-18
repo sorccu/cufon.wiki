@@ -40,3 +40,4 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *paukr* "using cufón for titles and main navigation":http://www.paukr.de
 * *mitredata* "using cufón for main navigation":http://www.mitredata.co.uk
 * *J-iNETsolutions* "using cufón for headings and navigation":http://www.jnetsolutions.net
+* *ServiceCut* "using cufón for headings, navigation and quotes":http://servicecut.nl
