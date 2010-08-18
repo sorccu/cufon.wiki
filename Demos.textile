@@ -1,6 +1,5 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
-* *printio.ru design editor* "using cufón for rendering text on canvas, when designing tshirts, caps, business cards":http://printio.ru/ringer_man_tees/new
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *Adobe* "Adobe TV and Adobe developer connection use cufón":http://tv.adobe.com
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
@@ -57,6 +56,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *paukr* "using cufón for titles and main navigation":http://www.paukr.de
 * *Patrick DeVivo* "using cufón for headings":http://patrickdevivo.com
 * *Pizzeria Soprano* "using cufón for headings, and important text areas":http://soprano.lublin.pl by "Devoth Design":http://www.devoth.com
+* *printio.ru design editor* "using cufón for rendering text on canvas, when designing tshirts, caps, business cards":http://printio.ru/ringer_man_tees/new
 * *PokerString.com* "cufónized logo, menus and post titles":http://pokerstring.com
 * *Rakie and Jake* "using cufón for nav and headings":http://www.rakieandjake.com/
 * *Raytown Chamber of Commerce* "using cufón for headings":http://www.raytownchamber.com/
