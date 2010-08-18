@@ -31,11 +31,13 @@ h2. Step 3 - Replacing text
 </html>
 </pre>
 
+__For the purposes of this example you may ignore everything that is not contained by @<head>@.__
+
 So what exactly happens here?
 
-First, on line 4, we include the "YUI compressed":http://developer.yahoo.com/yui/compressor/ version of cufón that you should always use. 
+First, on line 5, we include the "YUI compressed":http://developer.yahoo.com/yui/compressor/ version of cufón that you should always use. 
 
-Then, on line 5, we include the font that we got from Step 2. Nothing special here, you include it just like you would any other JavaScript file. So far so good.
+Then, on line 6, we include the font that we got from Step 2. Nothing special here, you include it just like you would any other JavaScript file. So far so good.
 
 Then we get to the magic part. We want to replace all @<h1>@ elements in the document. And that's exactly what the tell cufón to do, with @Cufon.replace('h1')@. Nothing else is needed, cufón will use the CSS styles associated with the elements and determine what to do.
 
