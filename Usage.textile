@@ -10,7 +10,7 @@ h2. Step 2 - Generate a font
 
 You may use the "generator at our website":http://cufon.shoqolate.com/generate/ or run a copy of your own. If you plan on the latter option you're probably clever enough to figure out how to get it running - "the source":http://github.com/sorccu/cufon/tree/master is available from GitHub. 
 
-The resulting file will be named as follows: @name_of_the_font@_@font weight as a number@.font.js. So, for example, the bold version of "Bitstream Vera Sans":http://en.wikipedia.org/wiki/Bitstream_Vera would result in a file called Bitstream_Vera_Sans_600.font.js. Similarly, multiple fonts in one file will result in a file called @name_of_font_1@_@weight of font 1@-@name_of_font_2@_@weight of font 2@.font.js. The format is the same, but the fonts are separated with a hyphen. If the name gets really long you might want to rename it yourself. The name of the file does not matter.
+The resulting file will be named as follows: *{color:red}name_of_the_font*_*{color:red}font weight as a number*.font.js. So, for example, the bold version of "Bitstream Vera Sans":http://en.wikipedia.org/wiki/Bitstream_Vera would result in a file called Bitstream_Vera_Sans_600.font.js. You are free to rename the file if you want.
 
 __Using the generator should be pretty straightforward, but ideas that enhance usability are always welcome. Please use "our Google Group":http://groups.google.com/group/cufon for that.__
 
