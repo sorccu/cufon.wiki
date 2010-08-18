@@ -1,4 +1,4 @@
-h2. Cufón has been tested and works in the following browsers:
+h2. The following browsers are supported:
 
 * Internet Explorer[1] 6, 7 and 8
 * Mozilla Firefox 1.5+
@@ -8,9 +8,9 @@ h2. Cufón has been tested and works in the following browsers:
 
 Any reasonably recent Gecko and WebKit variant should also work just fine. If not, we'd like to hear about it.
 
-fn1. Stand-alone versions are not supported.
+fn1. Stand-alone versions are not supported. Internet Explorer 8 is supported starting from RC1. The current public build of Windows 7 (build 7000) comes with Beta 2, which does not work.
 
-h2. Support for the following browsers is planned:
+**If there's enough demand, we may also consider supporting the following browsers:**
 
 * Internet Explorer 5.5 - untested
 * Safari 2 - does not work, fails silently.
