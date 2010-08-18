@@ -119,7 +119,7 @@ Word-spacing was not supported until version 1.04.
 
 h2. @:hover@
 
-For performance reasons @:hover@ is not enabled by default, which means that you'll have to enable it separately for elements that need it. You can do this with with:
+For performance reasons @:hover@ is not enabled by default, which means that you'll have to enable it separately for elements that need it. You can do this with:
 
 <pre>
 <code>Cufon.replace('h1', {
@@ -149,6 +149,8 @@ To use different options (such as gradients or text shadows) on @:hover@, do thi
 	}
 });</code>
 </pre>
+
+Note that you cannot add a hover effect to an element that has already been replaced. You can, however, replace the hoverable element first and then the parent element after that. The hover effect will still apply.
 
 See [[API]] for more details.
 
