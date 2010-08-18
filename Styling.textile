@@ -1,4 +1,4 @@
-Cufón supports most text-related CSS properties out-of-the-box. However, extra care is sometimes needed for the following properties:
+Cufón supports most text-related CSS properties out-of-the-box. However, extra care is sometimes needed with the following properties:
 
 h3. @line-height@
 
