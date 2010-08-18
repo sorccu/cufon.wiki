@@ -8,7 +8,7 @@ __Should you experience problems or if you just want to poke around a little, yo
 
 h2. Step 2 - Generate a font
 
-You may use the "font generator at our website":http://textendr.org/generate/ or run a copy of your own. If you plan on going for the latter option you're probably clever enough to figure out how to get it running - "the source":http://github.com/sorccu/cufon/tree/master is available from GitHub. 
+You may use the "font generator at our website":http://cufon.shoqolate.com/generate/ or run a copy of your own. If you plan on going for the latter option you're probably clever enough to figure out how to get it running - "the source":http://github.com/sorccu/cufon/tree/master is available from GitHub. 
 
 The name of the resulting file will include the name of the font and the weight of the font (as a number - 400 is equivalent to "normal" and 600 means "bold"). So, for example, the bold version of "Bitstream Vera Sans":http://en.wikipedia.org/wiki/Bitstream_Vera would result in a file called Bitstream_Vera_Sans_600.font.js. The name of the file doesn't actually matter at all, but it makes it easier for you to identify your fonts.
 
