@@ -2,7 +2,7 @@ The Cufón API is simple yet powerful. We aim to keep it 100% backwards-compatib
 
 All API methods return the Cufon object, which means that it's possible to chain them. For example, the following is completely legal:
 
-<pre><code>Cufon('h1')('h2').now();</code></pre>
+<pre><code>Cufon.set('fontFamily', 'Amaze').replace('h1')('h2');</code></pre>
 
 h2. @Cufon.now()@
 
