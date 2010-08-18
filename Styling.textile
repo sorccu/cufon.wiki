@@ -14,6 +14,36 @@ h2. CSS properties
 
 Cufón supports most text-related CSS properties out-of-the-box, making Cufón-specific CSS rules completely unnecessary in most cases. However, extra care is sometimes needed with the following properties:
 
+h3. @color@
+
+Cufón extends the CSS color property to support gradients. They work like this:
+
+<pre>
+<code>Cufon.replace('h1', {
+	color: '-linear-gradient(white, black)'
+});</code>
+</pre>
+
+The colors go from top to bottom, which means that in this case the top would be white, eventually fading to black at the bottom. You may use any CSS2 color value, and naturally you may specify more than two colors:
+
+<pre>
+<code>Cufon.replace('h1', {
+	color: '-linear-gradient(red, #fff, #23d559, rgb(0, 0, 0))'
+});</code>
+</pre>
+
+This would result in a gradient that goes from red to white to green to black, with even stops. To speficy stops, use the following syntax:
+
+<pre>
+<code>Cufon.replace('h1', {
+	color: '-linear-gradient(red, 0.2=#fff, 0.8=#23d559, rgb(0, 0, 0))'
+});</code>
+</pre>
+
+The stops go from 0 to 1. If you choose to specify the values manually it is your responsibility to make sure that stops 0 and 1 have a value.
+
+Only linear gradients going from top to bottom are supported at this time.
+
 h3. @font-size@
 
 Due to differences in the way browsers return computed CSS values, the size of the replaced text may vary by one pixel. This is usually very hard to even notice, but in case you need absolute control you may specify a pixel value instead, either in the CSS file itself or as a configuration setting during replacement. Predefined keywords such as "larger" and "xx-small" are not supported in Internet Explorer.
