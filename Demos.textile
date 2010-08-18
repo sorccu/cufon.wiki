@@ -1,7 +1,5 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
-* *Flash games* "using cufon for intro text with 'INFECTED' font":http://www.flash-games31.com
-* *4b8 url shortener* "cufon used in headlines and links":http://4b8.de
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
 * *bananapoker* "using cufón for all headings and nav":http://www.bananapoker.com
@@ -20,6 +18,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
 * *EpLister* "using cufón for nav and headings":http://www.eplister.com
 * *Fashbo - fashion community* "using cufón for headings":http://www.fashbo.com by "A2 Design":http://www.a2design.biz
+* *Flash games* "using cufon for intro text with 'INFECTED' font":http://www.flash-games31.com
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
 * *id3 (bangkok)* "using cufón for nav and headings":http://www.id3.co.th
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
@@ -52,3 +51,4 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Netsi1964* "Embeding custom fonts - Is it easy? Lets test 'cufón'":http://www.netsi.dk/showcases/cufon.html
 * *Lustige Streiche* "using cufón for headlines and links":http://www.lustige-streiche.de
 * *meowsk* "using cufón for headlines and nav":http://www.meowsk.com
+* *4b8 url shortener* "cufon used in headlines and links":http://4b8.de
