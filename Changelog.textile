@@ -2,6 +2,7 @@ h2. 1.10 <small>(in development)</small>
 
 [NEW] You can now use unicode ranges to select glyphs.
 [NEW] Wildcards (e.g. *.example.org) now cover the domain (example.org) as well instead of just the subdomains.
+[NEW] Added support for BBC Glow's selector engine.
 [FIXED] Removed Hoefler & Frere-Jones from the list of foundries requiring a separate license. They have decided not to offer a compatible license for now.
 [FIXED] Added @<noscript>@ to the list of elements that are ignored by default.
 [FIXED] Latin-1 Supplement now covers the Euro symbol too because you might expect that. Also added a new predefined glyph group for Currency Symbols.
