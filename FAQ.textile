@@ -91,14 +91,14 @@ h3. Solution
 
 We can't fix this. This problem is almost always caused by a 3rd party script, sometimes your own code. Solving the problem requires lots of JavaScript debugging experience. The "Cufón Google Group":http://groups.google.com/group/cufon may be able to help if you are unable to solve this problem by yourself (but please do at least give it a try first). Note that you will need to post a link to your site, as there is no universal fix for this issue and we will need to see your code.
 
-Things to look out for in your own code:
+h4. Things to look out for in your own code:
 
 <pre><code>$(':checkbox, :radio')
 </code></pre>
 
 These jQuery selectors are not limited to input elements and will go through and access the "type" attribute of all elements they can find. The easiest fix is to simply include tag names in the selectors, like so: @$('input:checkbox, input:radio')@. It's faster too.
 
-Problematic 3rd party scripts:
+h4. Problematic 3rd party scripts:
 
-Omniture Web Analytics (just older versions?)
-Some PNG fixes
+* Omniture Web Analytics (just older versions?)
+* Some PNG fixes
