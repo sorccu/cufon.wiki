@@ -80,3 +80,25 @@ If everything went fine, you should now have a valid Cufón font in your hands. 
 
 <pre><code>php convert.php --help
 </code></pre>
+
+h2(#faq-7). #7) I get this error in IE: "Attribute only valid on v:image" (sometimes simply "Failed")
+
+h3. Cause
+
+This is most commonly caused by something accessing the "type" attribute of a VML element. While that may not sound problematic, it is. Here's what happens. When you access certain VML attributes on VML elements that do not support those attributes, IE, for some reason, decides that the best course of action is to invalidate the whole element and prevent any further access to any of its attributes. A debugger is usually of no help, as this error doesn't occur when the illegal attribute is accessed, but later in your code when you access an attribute again. The reported line number and file will often have nothing to do with the issue.
+
+h3. Solution
+
+We can't fix this. This problem is almost always caused by a 3rd party script, sometimes your own code. Solving the problem requires lots of JavaScript debugging experience. The "Cufón Google Group":http://groups.google.com/group/cufon may be able to help if you are unable to solve this problem by yourself (but please do at least give it a try first). Note that you will need to post a link to your site, as there is no universal fix for this issue and we will need to see your code.
+
+Things to look out for in your own code:
+
+<pre><code>$(':checkbox, :radio')
+</code></pre>
+
+These jQuery selectors are not limited to input elements and will go through and access the "type" attribute of all elements they can find. The easiest fix is to simply include tag names in the selectors, like so: @$('input:checkbox, input:radio')@. It's faster too.
+
+Problematic 3rd party scripts:
+
+Omniture Web Analytics (just older versions?)
+Some PNG fixes
