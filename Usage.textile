@@ -21,7 +21,7 @@ The name of the resulting file will include the name of the font and the weight 
 
 __Using the generator should be pretty straightforward, but ideas that enhance usability are always welcome. Please use "our Google Group":http://groups.google.com/group/cufon for that.__
 
-h2. Step 3 - Replacing text
+h2. Step 3 - Replace text
 
 <pre>
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
@@ -53,7 +53,7 @@ Then we get to the magic part. We want to replace all @<h1>@ elements in the doc
 
 In order to avoid unnecessary duplication cufón does not come bundled with a selector engine, which means that by default you'll only be able to use tag names (such as @h1@) as selectors. However, cufón detects quite a few popular JavaScript frameworks (such as jQuery, MooTools, Dojo and Prototype) automatically, so if you're using one you'll only need to include it before cufón and things like @Cufon.replace('#content > h1:first-child')@ and @Cufon.replace('#nav a')@ will work just fine.
 
-h2. Step 4 - Making Internet Explorer behave
+h2. Step 4 - Make Internet Explorer behave
 
 Unfortunately one problem remains with Internet Explorer. In most cases, there is a short but visible delay before the text is replaced. You can avoid this issue by inserting the following snippet right before the closing @</body>@ tag (or before any external scripts such as Google Analytics):
 
