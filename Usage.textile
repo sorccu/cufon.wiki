@@ -16,8 +16,7 @@ h2. The short version
 ## At the bottom, accept the generator terms. This is different from the EULA checkbox. Both must be checked.
 ## Submit the form and you're done! If you get an error message, read it and act accordingly.
 # Upload the generated .font.js file to your server. You may rename the file.
-# Your HTML should look like this: <pre><code>
-<!doctype html>
+# Your HTML should look like this: <pre><code><!doctype html>
 <html>
 	<head>
 		<title>Playing with Cufón</title>
