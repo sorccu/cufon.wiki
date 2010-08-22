@@ -21,6 +21,8 @@ h2. The short version
 	<head>
 		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 		<title>Playing with Cufón</title>
+		<!-- Stylesheets here, before all scripts. Helps avoid styling issues. -->
+		<link rel="stylesheet" type="text/css" href="style.css" />
 		<!--
 		If you want to use complex selectors with Cufón, load a selector engine (JavaScript framework) here.
 		We support jQuery, Sizzle, MooTools, Dojo, Prototype and other popular frameworks.
