@@ -19,6 +19,7 @@ h2. The short version
 # Your HTML should look like this: <pre><code><!doctype html>
 <html>
 	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 		<title>Playing with Cufón</title>
 		<!--
 		If you want to use complex selectors with Cufón, load a selector engine (JavaScript framework) here.
