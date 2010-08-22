@@ -2,10 +2,55 @@ Cufón has been designed with developers in mind. Therefore the API is simple an
 
 See [[API]] for more detailed, JavaScript-specific documentation. For experienced users only!
 
-*Prefer video? "Try the helpful screencast":http://net.tutsplus.com/videos/screencasts/the-easiest-way-to-use-any-font-you-wish/ by "Jeffrey Way":http://net.tutsplus.com/author/jeffreyway/* and visit for *"eyoosuf":http://eyoosuf.com/resource/font-replacement-with-cufon/* for simple way of usage.
+*Prefer video? "Try the helpful screencast":http://net.tutsplus.com/videos/screencasts/the-easiest-way-to-use-any-font-you-wish/ by "Jeffrey Way":http://net.tutsplus.com/author/jeffreyway/*.
 
+h2. The short version
 
-h2. Step 1 - Get cufón!
+# Download @cufon-yui.js@ from the "cufón website":http://cufon.shoqolate.com/generate/ and upload it to your own server.
+#* If you're upgrading, just replace your old @cufon-yui.js@ and you're good to go. No need to convert your fonts again. 
+# Use the font converter (generator) on the website:
+## Choose the font file you want to convert. Try not to enter the same file multiple times.
+## In case of multiple font files, you may want to enter the font name to the font-family text box. This helps avoid naming troubles.
+## Check the EULA checkbox right below the file upload fields (but only if you agree, of course).
+## The default settings are good for most people. You don't have to modify them.
+## At the bottom, accept the generator terms. This is different from the EULA checkbox. Both must be checked.
+## Submit the form and you're done! If you get an error message, read it and act accordingly.
+# Upload the generated .font.js file to your server. You may rename the file.
+# Your HTML should look like this: <pre><code>
+<!doctype html>
+<html>
+	<head>
+		<title>Playing with Cufón</title>
+		<!--
+		If you want to use complex selectors with Cufón, load a selector engine (JavaScript framework) here.
+		We support jQuery, Sizzle, MooTools, Dojo, Prototype and other popular frameworks.
+		-->
+		<script src="cufon-yui.js" type="text/javascript"></script>
+		<script src="YourFont.font.js" type="text/javascript"></script>
+		<script type="text/javascript">
+			Cufon.replace('h1'); // Works without a selector engine
+			Cufon.replace('#sub1'); // Requires a selector engine for IE 6-7, see above
+		</script>
+	</head>
+	<body>
+		<h1>Your custom font here</h1>
+		<h2 id="sub1">Your custom font here too</h2>
+		<!-- To avoid delays, initialize Cufón before other scripts at the bottom -->
+		<script type="text/javascript"> Cufon.now(); </script>
+		<!-- Google Analytics and other scripts here -->
+	</body>
+</html>
+</code></pre>
+# And you're set! To avoid hard-to-spot issues, here are a few things to look out for in your HTML:
+#* A transitional doctype will break line-height, use a strict or HTML5 doctype.
+#* Avoid whitespace (or anything else for that matter) before the doctype. This has been known to affect printing in IE.
+#* UTF-8 is the only supported character set. Use others at your own risk. Characters may go missing.
+
+If you need support, we've got a "Google Group":http://groups.google.com/group/cufon for that, but please do try to solve the problem by yourself first. We're busy too!
+
+h2. The longer version
+
+h3. Step 1 - Get cufón!
 
 It is highly recommended that you always use the "YUI-compressed version of cufón":http://cufon.shoqolate.com/js/cufon-yui.js, available from the "cufón website":http://cufon.shoqolate.com/generate/. Download the file and upload it to your own server.
 
@@ -13,7 +58,7 @@ It is highly recommended that you always use the "YUI-compressed version of cuf�
 
 __Should you experience problems or if you just want to poke around a little, you may also use the "uncompressed version":http://github.com/sorccu/cufon/tree/master/js/cufon.js, available from GitHub.__
 
-h2. Step 2 - Generate a font
+h3. Step 2 - Generate a font
 
 You may use the "font generator at our website":http://cufon.shoqolate.com/generate/ or run a copy of your own. If you plan on going for the latter option you're probably clever enough to figure out how to get it running - "the source":http://github.com/sorccu/cufon/tree/master is available from GitHub. 
 
@@ -21,7 +66,7 @@ The name of the resulting file will include the name of the font and the weight 
 
 __Using the generator should be pretty straightforward, but ideas that enhance usability are always welcome. Please use "our Google Group":http://groups.google.com/group/cufon for that.__
 
-h2. Step 3 - Replace text
+h3. Step 3 - Replace text
 
 <pre>
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
@@ -53,7 +98,7 @@ Then we get to the magic part. We want to replace all @<h1>@ elements in the doc
 
 In order to avoid unnecessary duplication cufón does not come bundled with a selector engine, which means that by default you'll only be able to use tag names (such as @h1@) as selectors. However, cufón detects quite a few popular JavaScript frameworks (such as jQuery, MooTools, Dojo and Prototype) automatically, so if you're using one you'll only need to include it before cufón and things like @Cufon.replace('#content > h1:first-child')@ and @Cufon.replace('#nav a')@ will work just fine.
 
-h2. Step 4 - Make Internet Explorer behave
+h3. Step 4 - Make Internet Explorer behave
 
 Unfortunately one problem remains with Internet Explorer. In most cases, there is a short but visible delay before the text is replaced. You can avoid this issue by inserting the following snippet right before the closing @</body>@ tag (or before any external scripts such as Google Analytics):
 
