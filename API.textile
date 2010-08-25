@@ -112,7 +112,7 @@ h3. Options
 |_. softHyphens | Whether soft hyphens are enabled or not. Note that soft hyphens inside invisible (@display: none@) content are not supported because their coordinates cannot be calculated. <small>(since: 1.10)</small> | true, false | *true* |
 |_. textShadow | Renders text shadows. See [[Styling]] for examples. Can be defined in CSS but many browsers do not support it. | '1px 1px #000', .. | *'none'* |
 |_. textTransform | How to transform the text. Defined in CSS. | 'uppercase', 'lowercase', 'capitalize', 'none' | __Defined in CSS__ |
-|_. trim | If 'simple', trims all preceding and following whitespace in adjacent text nodes. If 'advanced', attempts to be more intelligent (i.e. does not simply remove everything). | 'simple', 'advanced' | *'simple'* |
+|_. trim | If 'simple', trims all preceding and following whitespace in adjacent text nodes. If 'advanced', attempts to be more intelligent (i.e. does not simply remove everything). Note that 'simple' can be too simple, and 'advanced' not intelligent enough. Whitespace problems can usually be fixed by using a less greedy selector (e.g. @Cufon.replace('body')@ is very bad, @Cufon.replace('h1')@ much better). <small>(since: 1.10)</small> | 'simple', 'advanced' | *'advanced'* |
 
 h4. Using options with @Cufon.replace()@
 
