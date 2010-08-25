@@ -9,7 +9,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *bed buzz* "using cufón for nav and headings":http://www.bed-buzz.com
 * *bedmgmt* "using cufón for nav and headings":http://www.bedmgmt.com
 * *bedsupperclub* "using cufón for headings & nav, @font-face for body copy. Roman and Thai scripts":http://www.bedsupperclub.com 
-* *Bj&oslash;rn Enki Web Design* "using cufón for headings and sub headings":http://www.bjornenki.com
+* *Bjørn Enki Web Design* "using cufón for headings and sub headings":http://www.bjornenki.com
 * *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
 * *BozBoz* "using Cufón for all headings":http://www.bozboz.co.uk/ by "Web Design Brighton":http://www.bozboz.co.uk
 * *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
@@ -17,7 +17,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Cristian Grossi Illustrator* "Italian artist, replace portfolio headings and intro text":http://www.crixtian.it
 * *Cristina Andrade Shiatsu*  "cufon for headings":http://cristinandrade.com
 * *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
-* *Cute Bingo* "using cufón for navigation":http://www.cutebingo.co.uk/ by "Sydney SEO":http://www.searchmatters.com.au
+* *Cute Bingo* "using cufón for navigation":http://www.cutebingo.co.uk/ by "Sydney Web Design":http://www.searchmatters.com.au
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
 * *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
 * *Design Experience Project* "cufon used in header and navigation by pisake cho":http://www.designexperienceproject.com
@@ -31,11 +31,11 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *GetResponse Email Marketing* "using cufón for headlines":http://www.getresponse.com 
 * *GERUWEB* "using cufón for h2 headlines":http://www.wir-wollen-ins-web.de
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
-* *iamseo* "using cufón for nav, logo and headings":http://www.iamseo.org by "Sydney SEO":http://www.searchmatters.com.au
+* *iamseo* "using cufón for nav, logo and headings":http://www.iamseo.org by "Bingo":http://www.cutebingo.co.uk
 * *id3 (bangkok)* "using cufón for nav and headings":http://www.id3.co.th
 * *Inkreel* "Rod Boev's portfolio uses cufón w/ jQuery animations, AJAX and CSS sliding doors":http://www.inkreel.com/
 * *Jesse Dodds* "using cufón for headings":http://new.graphicdznr.com
-* *Jung &amp; Willich* "using cufón for headlines (all browsers), body copy (non-IE), hyphenation enabled.":http://jungundwillich.de by "Jung &amp; Willich | Werbeagentur Braunschweig":http://jungundwillich.de
+* *Jung & Willich* "using cufón for headlines (all browsers), body copy (non-IE), hyphenation enabled.":http://jungundwillich.de by "Jung & Willich | Werbeagentur Braunschweig":http://jungundwillich.de
 * *Katiliya* "using cufón for nav and headings":http://www.katiliya.com
 * *LastTweet* "using cufón for content":http://www.lasttweet.com/
 * *Le Moustachiste* "using cufón for nav, headings, titles (some undergoing hover behavior on parent link item)":http://www.lemoustachiste.com 
@@ -62,6 +62,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Raytown Chamber of Commerce* "using cufón for headings":http://www.raytownchamber.com/
 * *Ross Malpass* "using cufón for headings":http://rossmalpass.co.uk
 * *Sağlık Hakkında Bilgiler* "using cufón for heading":http://saglik.ceplog.com/
+* *Search Matters* "using cufón for headings and navigation":http://www.searchmatters.com.au
 * *ServiceCut* "using cufón for tooltips":http://servicecut.nl
 * *Shea Media* "using cufón for headings and nav":http://www.sheamediaco.com/
 * *Ships and Trips Travel* "Cufon used with AJAX/jQuery/PHP/MySQL to dynamically update text for feature rotator and specials":http://www.shipsandtripstravel.com
