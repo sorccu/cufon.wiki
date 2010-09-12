@@ -25,7 +25,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Eclipse Ski* "using Cufón for all headings":http://www.eclipseski.co.uk/ by "Web Design Brighton":http://www.bozboz.co.uk
 * *Egret Windows* "using cufón for headings":http://www.mountainamericajerky.com by "Denver SEO":http://www.seodenver.com
 * *ehrlich werben* "using cufón for nav and headings":http://www.ehrlich-werben.com
-* *Epicurean'cats "using cufón for captions, nav and headings":http://epicats.com
+* *Epicurean'cats* "using cufón for captions, nav and headings":http://epicats.com
 * *EpLister* "using cufón for nav and headings":http://www.eplister.com
 * *Fashbo - fashion community* "using cufón for headings":http://www.fashbo.com by "A2 Design":http://www.a2design.biz
 * *Flash games* "using cufon for intro text with 'INFECTED' font":http://www.flash-games31.com
