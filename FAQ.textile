@@ -1,5 +1,7 @@
 h2(#faq-1). #1) Cufón only works in IE 8, Firefox 3.5 and Safari 3.2+. Why?
 
+__For IE9 Beta, see FAQ 8.__
+
 h3. Cause
 
 Instead of shipping with a selector engine of its own, Cufón takes advantage of selector engines provided by other JavaScript frameworks, and - if none is loaded - the browser itself. Newer browsers come with built-in selector engines (@document.querySelectorAll()@) which accept full CSS selectors. Older browsers, however, only have @document.getElementsByTagName()@ which only accepts tag names. This is why simple selectors such as "h1" work in all browsers but more advanced selectors such as ".cufon" or "#nav a" do not.
@@ -102,3 +104,29 @@ h4. Problematic 3rd party scripts:
 
 * Omniture Web Analytics (just older versions?)
 * Some PNG fixes
+
+h2(#faq-8). #8) Cufón doesn't work in Internet Explorer 9 Beta!
+
+h3. Cause
+
+We are investigating the cause.
+
+h3. Solution
+
+If you absolutely cannot stand beta software breaking your product, here's what you can do:
+
+<pre><code><!--[if gte IE 9]>
+	<script type="text/javascript">
+		Cufon.set('engine', 'canvas');
+	</script>
+<![endif]-->
+</code></pre>
+
+Place it in your HTML before all the @Cufon.replace()@ calls and you're good to go. You don't necessarily have to use conditional comments but you get the idea.
+
+Alternatively you can force IE9 to behave like IE8 (or 7):
+
+<pre><code><meta http-equiv="X-UA-Compatible" content="IE=8" />
+</code></pre>
+<pre><code><meta http-equiv="X-UA-Compatible" content="IE=7" />
+</code></pre>
