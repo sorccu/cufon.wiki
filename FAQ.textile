@@ -107,13 +107,15 @@ h4. Problematic 3rd party scripts:
 
 h2(#faq-8). #8) Cufón doesn't work in Internet Explorer 9 Beta!
 
-h3. Cause
-
-We are investigating the cause.
-
 h3. Solution
 
-If you absolutely cannot stand beta software breaking your product, here's what you can do:
+This was fixed in 1.10, the current development version. We'll try to push out a new release soon. Meanwhile, here's what you can do:
+
+h4. If you can update your cufon-yui.js:
+
+Download the "latest nightly":http://github.com/sorccu/cufon/raw/master/js/cufon.js and replace your old cufon-yui.js with it. 
+
+h4. Here's what you can do if you don't want to update your cufon-yui.js:
 
 <pre><code><!--[if gte IE 9]>
 	<script type="text/javascript">
