@@ -109,7 +109,7 @@ h2(#faq-8). #8) Cufón doesn't work in Internet Explorer 9 Beta!
 
 h3. Solution
 
-This was fixed in 1.09i. Just download a new cufon-ui.js and you're good to go. It's fully backwards-compatible too.
+This was fixed in 1.09i. Just download a new cufon-yui.js from the "official site":http://cufon.shoqolate.com/generate/ and you're good to go. It's fully backwards-compatible too.
 
 Here's what you can do if you don't want to update your cufon-yui.js for some reason:
 
