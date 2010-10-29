@@ -109,13 +109,9 @@ h2(#faq-8). #8) Cufón doesn't work in Internet Explorer 9 Beta!
 
 h3. Solution
 
-This was fixed in 1.10, the current development version. We'll try to push out a new release soon. Meanwhile, here's what you can do:
+This was fixed in 1.09i. Just download a new cufon-ui.js and you're good to go. It's fully backwards-compatible too.
 
-h4. If you can update your cufon-yui.js:
-
-Download the "latest nightly":http://github.com/sorccu/cufon/raw/master/js/cufon.js and replace your old cufon-yui.js with it. 
-
-h4. Here's what you can do if you don't want to update your cufon-yui.js:
+Here's what you can do if you don't want to update your cufon-yui.js for some reason:
 
 <pre><code><!--[if gte IE 9]>
 	<script type="text/javascript">
@@ -124,7 +120,7 @@ h4. Here's what you can do if you don't want to update your cufon-yui.js:
 <![endif]-->
 </code></pre>
 
-Place it in your HTML before all the @Cufon.replace()@ calls and you're good to go. You don't necessarily have to use conditional comments but you get the idea.
+Place it in your HTML before all the @Cufon.replace()@ calls and you're good to go. You don't necessarily have to use conditional comments but you get the idea; only IE9 (and greater) should see this rule.
 
 Alternatively you can force IE9 to behave like IE8 (or 7):
 
