@@ -1,3 +1,5 @@
+<small>Note: if you see a vandalized page (obvious spam or deleted content) please let us know!</small>
+
 h2. Table of contents
 
 * [[About]] – what is it and how does it work?
