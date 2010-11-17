@@ -1,5 +1,7 @@
 This page lists sites using cufón and also some user-submitted examples. Feel free to add your own!
 
+
+* *All-In-One Cufon* "cufon examples":http://www.sramekdesign.com/wordpress/plugins/all-in-one-cufon/
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *Adobe* "Adobe TV and Adobe developer connection use cufón":http://tv.adobe.com
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
