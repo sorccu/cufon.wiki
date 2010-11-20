@@ -10,6 +10,7 @@ h2. 1.10 <small>(in development)</small>
 [NEW] Soft hyphens are now supported. They are enabled by default and work with fluid content. Credits go to Jung & Willich for the implementation idea.
 [NEW] New hooks: modifyText(text, textNode, element, options), onBeforeReplace(element, options) and onAfterReplace(element, options). See API.
 [NEW] Added a predefined glyph group for Portuguese. Thanks @Graffo!
+[NEW] New option: ignoreClass. Allows you to ignore elements based on a single or multiple class names. Not in use by default.
 [FIXED] Removed Hoefler & Frere-Jones from the list of foundries requiring a separate license. They have decided not to offer a compatible license for now.
 [FIXED] Added @<noscript>@ to the list of elements that are ignored by default.
 [FIXED] Latin-1 Supplement now covers the Euro symbol too because you might expect that. Also added a new predefined glyph group for Currency Symbols.
