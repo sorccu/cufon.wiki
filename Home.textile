@@ -21,4 +21,4 @@ Have you implemented a new feature or fixed a bug? Use a "pull request":http://g
 
 Looking for other ways to support the project? Consider a donation:
 
-<a href='http://www.pledgie.com/campaigns/3717'><img alt='Click here to lend your support to: cufon and make a donation at www.pledgie.com !' src='http://www.pledgie.com/campaigns/3717.png?skin_name=chrome' border='0' /></a>
+!http://pledgie.com/campaigns/3717.png?skin_name=chrome!:http://www.pledgie.com/campaigns/3717
