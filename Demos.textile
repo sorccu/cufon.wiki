@@ -15,6 +15,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Bjørn Enki Web Design* "using cufón for headings and sub headings":http://www.bjornenki.com
 * *British Council Collection* "using cufón for second level navigation":http://collection.britishcouncil.org/
 * *BozBoz* "using Cufón for all headings":http://www.bozboz.co.uk/ by "Web Design Brighton":http://www.bozboz.co.uk
+* *Calayuca "Cufon used for menu and titles":http://www.calayuca.com by "Maquetador":http://maquetador-web.com
 * *Cameron Moll*'s "comprehensive cufón test pages":http://www.cameronmoll.com/articles/cufon/
 * *Colchester Free Festival* "Cufon used for countdown page, auto refreshes font on change":http://www.colchesterfreefestivalc.o.uk
 * *Cristian Grossi Illustrator* "Italian artist, replace portfolio headings and intro text":http://www.crixtian.it
