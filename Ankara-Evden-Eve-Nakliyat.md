@@ -1,1 +1,1 @@
-[url=http://www.gulumnakliyat.net]Ankara evden eve nakliyat[/url]
+[[Ankara evden eve nakliyat]]
