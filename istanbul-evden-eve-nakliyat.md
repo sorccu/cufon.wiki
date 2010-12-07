@@ -1,1 +1,2 @@
-evden eve nakliyat istanbul tşımacılık  hizmetleri.
+
+[URL=http://www.evdenevenakliyatsec.com]evden eve nakliyat[/URL] istanbul tşımacılık  hizmetleri.
