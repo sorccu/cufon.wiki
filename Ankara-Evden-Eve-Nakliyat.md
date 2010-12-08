@@ -1,1 +1,0 @@
-[[www.gulumnakliyat.net]]
