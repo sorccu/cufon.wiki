@@ -94,6 +94,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Evden Eve Nakliyat* "Evden eve nakliyat firmaları":http://www.evdenevenakliyat.com
 * *Mesafe* "İller Arası Mesafe":http://www.illerarasimesafe.com
 * *Ankara Nakliyat* "Ankara evden eve nakliyat":http://www.ankaranakliyat.org
+* *Seks Shop* "Seks Shop Istanbult":http://www.sexshopist.com
 * *Webservice* "cufon used in headlines, links and some":http://webservices.ge
 * *FerienwohnungGreetsiel* "cufon used for navigation and for headings!":http://www.greetsiel-feriendomizil.de
 * *Blue Village Resort* "cufon used in headlines and navigation":http://www.bluevillagekrabiresort.com
