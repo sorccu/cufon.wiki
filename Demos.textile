@@ -105,3 +105,6 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Beddengoed Exclusief webshop* "Title and beddengoed menu typography":http://beddengoedexclusief.nl
 * *Microsoft Office for Mac* "Marketing tagline H1 and H2 text":http://www.microsoft.com/mac/
 * *Web Tasarım* "Gaziantep Web Tasarım":http://www.elemitasarim.com
+* *Billboard* "Gaziantep billboard":http://www.elemitasarim.com
+* *Gaziantep Billboard* "Gaziantep billboard":http://www.elemitasarim.com
+
