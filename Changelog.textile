@@ -25,6 +25,11 @@ h2. 1.10 <small>(in development)</small>
 [FIXED] Font-size: 0 no longer causes errors.
 [FIXED] Fixed text-transform: capitalize with accented characters.
 [FIXED] Fixed IE9. IE9 now uses the canvas engine, which is less prone to future breakage.
+[FIXED] Fixed an issue with @<link rel="stylesheet" type="totally/fake">@. WebKit loads it, other browsers do not. Added tests.
+
+h2. 1.09i <small>(Sep 26 2010)</small>
+
+[FIXED] Fixed IE9. IE9 now uses the canvas engine, which is less prone to future breakage.
 
 h2. 1.09 <small>(Oct 13 2009)</small>
 
