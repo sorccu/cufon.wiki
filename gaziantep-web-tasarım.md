@@ -1,1 +1,0 @@
-gaziantep web tasarım[[http://www.elemitasarim.com]]
