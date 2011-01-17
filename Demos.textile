@@ -86,6 +86,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *TwoFoot Creative* "using cufón for headings":http://twofootcreative.com/
 * *Viva España* "cufon for headings and some intro text":http://vivaespana.antpaw.org
 * *Wina&Sery* "using cufón for headlines and naviation":http://www.winaisery.pl/
+* *Wyjadacze.pl* "Zobacz zanim zjesz":http://www.wyjadacze.pl
 * *Zendesk* "using cufón for headings":http://www.zendesk.com
 * *Zack Herrera Photo* "using cufón for headings, navigation and small amounts of dynamic text":http://www.zackherreraphoto.com
 * *ZooDotCom* "using cufón for titles":http://www.zoodotcom.com
@@ -98,4 +99,3 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *The Graphic Design School Blog* "Title Typography":http://www.thegraphicdesignschool.com/blog/
 * *Beddengoed Exclusief webshop* "Title and beddengoed menu typography":http://beddengoedexclusief.nl
 * *Microsoft Office for Mac* "Marketing tagline H1 and H2 text":http://www.microsoft.com/mac/
-
