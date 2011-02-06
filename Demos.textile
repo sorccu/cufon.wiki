@@ -35,6 +35,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Flash games* "using cufon for intro text with 'INFECTED' font":http://www.flash-games31.com
 * *GetResponse Email Marketing* "using cufón for headlines":http://www.getresponse.com 
 * *GERUWEB* "using cufón for h2 headlines":http://www.wir-wollen-ins-web.de
+* *Hambrook Web Design* uses a "custom cms Cufon plugin":http://www.hambrook.co.nz for headings
 * *Heather Rose Makeup Artistry*'s blog " links, italic text, and heading replacement w/ multiple fonts on page":http://www.halifaxmakeup.ca/blog/
 * *iamseo* "using cufón for nav, logo and headings":http://www.iamseo.org by "Bingo":http://www.cutebingo.co.uk
 * *id3 (bangkok)* "using cufón for nav and headings":http://www.id3.co.th
