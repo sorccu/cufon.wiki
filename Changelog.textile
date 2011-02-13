@@ -26,6 +26,7 @@ h2. 1.10 <small>(in development)</small>
 [FIXED] Fixed text-transform: capitalize with accented characters.
 [FIXED] Fixed IE9. IE9 now uses the canvas engine, which is less prone to future breakage.
 [FIXED] Fixed an issue with @<link rel="stylesheet" type="totally/fake">@. WebKit loads it, other browsers do not. Added tests.
+[FIXED] The hover option no longer "sticks around" if a replace call with hover disabled is made.
 
 h2. 1.09i <small>(Sep 26 2010)</small>
 
