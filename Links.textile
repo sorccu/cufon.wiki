@@ -3,5 +3,3 @@ h2. Related projects
 * "Myanmar Unicode Support":http://www.thanlwinsoft.org/ThanLwinSoft/MyanmarUnicode/WebDevelopers/myWebEg.php by *ThanLwinsoft* - probably the first one to use this idea. From 2005.
 * "typeface.js":http://typeface.neocracy.org/ by *David Chester* - a project very similar to cufón.
 * "strokeText.js":http://www.netzgesta.de/dev/text/ by *Christian Effenberger* - focused on text effects.
-* "Embeding custom fonts - Is it easy? Lets test 'Cufón'":http://www.netsi.dk/showcases/cufon.html by *Sten Hougaard* - get started in less than 30 minutes.
-* "Adding effects to your 'Cufon' custom fonts":http://www.netsi.dk/showcases/cufonShadow.html by *Sten Hougaard* - next step for in your use of Cufon.
