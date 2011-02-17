@@ -57,7 +57,8 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *MyVelo* "using Cufón for all headings, navigayion and sidebar":http://www.myvelo.co.uk/ by "Brighton SEO":http://www.bozboz.co.uk/seo-brighton
 * *Captain USB* "Lets test Cufón":http://www.captainusb.com/ by "Sphere United":http://sphereunited.com
 * *myWandtattoo* "mywandtattoo using cufón for headlines":http://www.mywandtattoo.de/
-* *Netsi1964* "Embeding custom fonts - Is it easy? Lets test 'cufón'":http://www.netsi.dk/showcases/cufon.html
+* *Netsi1964* "Embeding custom fonts - Is it easy? Lets test 'cufón'":http://www.netsi.dk/showcases/cufon.html by *Sten Hougaard*
+* *Netsi1964* "Adding effects to your 'Cufon' custom fonts":http://www.netsi.dk/showcases/cufonShadow.html by *Sten Hougaard*
 * *nSytes* "using cufón for nav":http://www.nSytes.com
 * *Original Travel* "using cufón for headings":http://originaltravel.co.uk/
 * *Oturia Web Design* "using cufón for headings":http://oturia.com/
