@@ -9,6 +9,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *ausujet* "using cufón for headings and nav":http://ausujet.com/
 * *bananapoker* "using cufón for all headings and nav":http://www.bananapoker.com
 * *Bauria* "using cufón for all headings":http://www.bauria.com/en/
+* *BMC Racing* "using cufón for all headings":http://www.bmc-racing.com/
 * *bed buzz* "using cufón for nav and headings":http://www.bed-buzz.com
 * *bedmgmt* "using cufón for nav and headings":http://www.bedmgmt.com
 * *bedsupperclub* "using cufón for headings & nav, @font-face for body copy. Roman and Thai scripts":http://www.bedsupperclub.com 
