@@ -109,3 +109,4 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Szeroki Kadr* "using cufón for titles/headings":http://www.szerokikadr.pl
 * *Inteligo* "using cufón for titles/headings":http://inteligo.pl/
 * *Biweekly* "using cufón for titles/headings and navigation":http://www.biweekly.pl/
+* *Akademia Nikona* "using cufón for titles/headings":http://www.akademianikona.pl/
