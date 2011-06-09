@@ -106,3 +106,6 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Microsoft Office for Mac* "Marketing tagline H1 and H2 text":http://www.microsoft.com/mac/
 * *Year of Moo* "Site Wide for Headings and Nav":http://www.yearofmoo.com
 * *faith floral studio* "great use of a grungy font":http://faithfloralstudio.com/
+* *Szeroki Kadr* "using cufón for titles/headings":http://www.szerokikadr.pl
+* *Inteligo* "using cufón for titles/headings":http://inteligo.pl/
+* *Biweekly* "using cufón for titles/headings and navigation":http://www.biweekly.pl/
