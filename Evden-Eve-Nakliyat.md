@@ -1,1 +1,0 @@
-Evden eve nakliyat firmalarının detaylı olarak tanıtılmış olduğu güncel nakliyat platformu
