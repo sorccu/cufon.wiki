@@ -14,7 +14,6 @@ h2. Table of contents
 * [[Trouble with font files]] – can’t convert a file? try these instructions.
 * [[Links]] – related projects
 * [[Demos]] – sites using cufón and examples submitted by our users
-* [[Demos]] – sites using cufón and examples submitted by our users
 
 h2. Want to help?
 
