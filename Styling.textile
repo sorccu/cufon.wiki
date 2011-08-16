@@ -111,7 +111,7 @@ Partially supported. Due to lack of native support in many browsers, this value 
 
 h3. @visibility@
 
-You can't use @visibility: hidden@ with elements containing Cufónized text in Internet Explorer 8 unless you set it after calling @Cufon.replace()@. In other words, @visibility@ must not be @hidden@ when @Cufon.replace()@ is called. Other than that it is fine. There are no problems with @display: none@.
+Internet Explorer 8 has some serious issues displaying Cufónized content within elements that have @visibility: hidden@ set. Please see [[FAQ]] 9, or use @display: none@ instead (which works perfectly).
 
 h3. @word-spacing@ <small>(since: 1.04)</small>
 
