@@ -159,11 +159,11 @@ Cons: Complicated, requires multiple steps. Code below.
 <pre><code>#menu li ul { visibility: hidden }
 </code></pre>
 
-*Step 2* - Add a *new rule*, following the pattern we have here:
+*Step 2* - Add a *new rule* as follows
 
 <pre><code>.cufon-replacing #menu li ul { visibility: visible; display: none }
 </code></pre>
-I.e. the selector is the same, but has been prepended with @.cufon-replacing @, which we'll take care of in a moment. *This must be a new rule!* Do not overwrite your old rule.
+Note that the selector is the same, but has been prepended with @.cufon-replacing@, which we'll take care of in a moment. *This must be a new rule!* Do not overwrite your old rule.
 
 *Step 3* - Add this JavaScript code somewhere before all your replace calls. *It must always be before the replace calls!*
 
