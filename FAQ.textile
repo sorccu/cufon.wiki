@@ -128,3 +128,55 @@ Alternatively you can force IE9 to behave like IE8 (or 7):
 </code></pre>
 <pre><code><meta http-equiv="X-UA-Compatible" content="IE=7" />
 </code></pre>
+
+h2(#faq-9). #9) My Cufónized text is completely hidden in Intenet Explorer 8
+
+h3. Cause
+
+This is a bug in Internet Explorer 8. If you have @visibility: hidden@ set on an element that contains Cufónized text you will likely encounter this bug. The bug only occurs if the visibility property is set before Cufón has actually done anything yet.
+
+h3. Solution
+
+There are a couple of solutions for this issue. Listed in order of simplicity:
+
+h4. Use @display: none@ instead
+
+Pros: Very simple.
+Cons: If your JS relies on reading dimensions from within this element (or from the element itself) it will fail.
+
+h4. Use @opacity@ (and MS filters) instead
+
+Pros: Relatively simple.
+Cons: You have to remember to write an alpha filter for IE. It can also sometimes cause other issues such as ugly black outline around your text.
+
+h4. Temporarily remove @visibility: hidden@ when Cufón is doing its thing
+
+Pros: Works great with 3rd party scripts that you don't want to modify.
+Cons: Complicated, requires multiple steps. Code below.
+
+*Step 1* - Locate the element that has @visibility: hidden@ set. It's going to be either the element you are replacing, and/or at least one of its ancestors. Let's assume that you found something like this:
+
+<pre><code>#menu li ul { visibility: hidden }
+</code></pre>
+
+*Step 2* - Add a *new rule*, following the pattern we have here:
+
+<pre><code>.cufon-replacing #menu li ul { visibility: visible; display: none }
+</code></pre>
+I.e. the selector is the same, but has been prepended with @.cufon-replacing @, which we'll take care of in a moment. *This must be a new rule!* Do not overwrite your old rule.
+
+*Step 3* - Add this JavaScript code somewhere before all your replace calls. *It must always be before the replace calls!*
+
+<pre><code>Cufon.CSS.ready(function() {
+  Cufon.CSS.addClass(Cufon.DOM.root(), 'cufon-replacing');
+});
+</code></pre>
+
+*Step 4* - Add this JavaScript code somewhere after all your replace calls. Just once, after you've replaced everything. *This must always be after the replace calls!*
+
+<pre><code>Cufon.CSS.ready(function() {
+  Cufon.CSS.removeClass(Cufon.DOM.root(), 'cufon-replacing');
+});
+</code></pre>
+
+After that it should work, with no other changes required.
