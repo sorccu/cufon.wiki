@@ -180,3 +180,70 @@ Note that the selector is the same, but has been prepended with @.cufon-replacin
 </code></pre>
 
 After that it should work, with no other changes required.
+
+
+h2(#faq-10). #10) I have dropdowns/submenus. Sometimes the hover color seems to "stick" when I leave a submenu.
+
+h3. Cause
+
+By default Cufón only listens to hover events on links. Because the link itself does not contain the submenu, when your mouse leaves the link (even to enter the submenu) this counts as a mouseleave event which pretty much means that Cufón no longer cares about the link until you bring your mouse over it again.
+
+h3. Solution
+
+Here is an example of what your *current code may look like*:
+
+<pre><code><ul id="menu">
+	<li><a href="#">Home</a></li>
+	<li>
+		<a href="#">Products</a>
+		<ul>
+			<li><a href="#">Product 1</a></li>
+			<li><a href="#">Product 2</a></li>
+			<li><a href="#">Product 3</a></li>
+		</ul>
+	</li>
+</ul>
+</code></pre>
+
+<pre><code>Cufon.replace('#menu a', { hover: true });
+</code></pre>
+
+You are going to have to *change the replace call depending on what you need*. Below are a few scenarios to choose from. When adapting these for your own use case please be especially care not to remove any of the greater-than (@>@) symbols as they mean a lot, the selectors need to be tied to a specific level. *Note that if your menu's ID is on a wrapper element, you need to add one more @> ul@ after the ID in the selector!*
+
+h4. I have two levels (top, sub) and I only want to replace the top level
+
+<pre><code>Cufon.replace('#menu > li', {
+	hover: true,
+	hoverables: { li: true },
+	ignore: { ul: true }
+});
+</code></pre>
+
+h4. I have two levels (top, sub) and I want to replace them both
+
+<pre><code>Cufon.replace('#menu > li', {
+	hover: true,
+	hoverables: { li: true },
+	ignore: { ul: true }
+});
+Cufon.replace('#menu > li > ul > li > a', {
+	hover: true
+});
+</code></pre>
+
+h4. I have three levels (top, sub, sub of sub) and I want to replace them all
+
+<pre><code>Cufon.replace('#menu > li', {
+	hover: true,
+	hoverables: { li: true },
+	ignore: { ul: true }
+});
+Cufon.replace('#menu > li > ul > li', {
+	hover: true,
+	hoverables: { li: true },
+	ignore: { ul: true }
+});
+Cufon.replace('#menu > li > ul > li > ul > li > a', {
+	hover: true
+});
+</code></pre>
