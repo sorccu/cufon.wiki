@@ -226,16 +226,20 @@ h4. I have two levels (top, sub) and I only want to replace the top level
 <pre><code>Cufon.replace('#menu > li', {
 	hover: true,
 	hoverables: { li: true },
-	ignore: { ul: true }
+	ignore: { ul: true },
+	textless: { li: true }
 });
 </code></pre>
+
+The @textless@ option prevents text directly within the @<li>@ element (which in most cases is just whitespace) from being replaced. The @<a>@ or anything else you have in there will still be replaced. If you do not use this option you might see your menu get a bit taller because of the (erroneously) replaced whitespace.
 
 h4. I have two levels (top, sub) and I want to replace them both
 
 <pre><code>Cufon.replace('#menu > li', {
 	hover: true,
 	hoverables: { li: true },
-	ignore: { ul: true }
+	ignore: { ul: true },
+	textless: { li: true }
 });
 Cufon.replace('#menu > li > ul > li > a', {
 	hover: true
@@ -247,12 +251,14 @@ h4. I have three levels (top, sub, sub of sub) and I want to replace them all
 <pre><code>Cufon.replace('#menu > li', {
 	hover: true,
 	hoverables: { li: true },
-	ignore: { ul: true }
+	ignore: { ul: true },
+	textless: { li: true }
 });
 Cufon.replace('#menu > li > ul > li', {
 	hover: true,
 	hoverables: { li: true },
-	ignore: { ul: true }
+	ignore: { ul: true },
+	textless: { li: true }
 });
 Cufon.replace('#menu > li > ul > li > ul > li > a', {
 	hover: true
