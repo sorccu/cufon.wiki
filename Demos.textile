@@ -61,6 +61,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Captain USB* "Lets test Cufón":http://www.captainusb.com/ by "Sphere United":http://sphereunited.com
 * *myWandtattoo* "mywandtattoo using cufón for headlines":http://www.mywandtattoo.de/
 * *Netsi1964* "Embeding custom fonts - Is it easy? Lets test 'cufón'":http://www.netsi.dk/showcases/cufon.html by *Sten Hougaard*
+* *Switch Commerce Credit Card Processing* "using cufón for nav and headings":http://www.switchcommerce.com
 * *Netsi1964* "Adding effects to your 'Cufon' custom fonts":http://www.netsi.dk/showcases/cufonShadow.html by *Sten Hougaard*
 * *nSytes* "using cufón for nav":http://www.nSytes.com
 * *Original Travel* "using cufón for headings":http://originaltravel.co.uk/
