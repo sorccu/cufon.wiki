@@ -5,7 +5,7 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *acidsmile's blog* "cufon for headings and some intro text":http://www.acidsmile.co.uk
 * *Adobe* "Adobe TV and Adobe developer connection use cufón":http://tv.adobe.com
 * *Ars Grafik* "using cufón for headings and nav":http://www.arsgrafik.com
-* *atoxi* "using cufón for body ":http://www.atoxi.com
+* *atoxi* "using cufón for body :)":http://www.atoxi.com
 * *ausujet* "using cufón for headings and nav":http://ausujet.com/
 * *bananapoker* "using cufón for all headings and nav":http://www.bananapoker.com
 * *Bauria* "using cufón for all headings":http://www.bauria.com/en/
