@@ -8,6 +8,7 @@
 # "Cufón doesn't work in Internet Explorer 9 Beta!":#wiki-faq-8
 # "My Cufónized text is completely hidden in Intenet Explorer 8":#wiki-faq-9
 # "I have dropdowns/submenus. Sometimes the hover color seems to "stick" when I leave a submenu.":#wiki-faq-10
+# "Cufón doesn't work in Firefox, but works in other browsers":#wiki-faq-11
 
 h2(#faq-1). #1) Cufón only works in IE 8, Firefox 3.5 and Safari 3.2+. Why?
 
@@ -264,3 +265,14 @@ Cufon.replace('#menu > li > ul > li > ul > li > a', {
 	hover: true
 });
 </code></pre>
+
+
+h2(#faq-11). #11) Cufón doesn't work in Firefox, but works in other browsers
+
+h3. Cause
+
+This issue is almost certainly caused by an empty stylesheet (@<link rel="stylesheet" href="" />@) in your HTML, which causes Cufón's CSS load detection to fail. This has been happening in recent versions of Firefox only, and seems to occur a lot with purchased WordPress templates. **Note that this snippet will cause your browser to load and use your front page as a stylesheet.** It's pretty much the same as @href="/"@. Extra slowness for zero gain.
+
+h3. Solution
+
+Search your HTML for empty stylesheets. Note that the markup on your site may differ from the example, but searching for @href=""@ might save you some trouble. Also, make sure to use the actual HTML (e.g. View Source in your browser) while doing this, if you only go through your template files the issue might be very difficult to spot as the empty href can be masked by, for example, a variable that has an empty value or a function call that returns an empty value.
