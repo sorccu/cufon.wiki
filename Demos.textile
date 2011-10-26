@@ -110,3 +110,5 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Inteligo* "using cufón for titles/headings":http://inteligo.pl/
 * *Biweekly* "using cufón for titles/headings and navigation":http://www.biweekly.pl/
 * *Akademia Nikona* "using cufón for titles/headings":http://www.akademianikona.pl/
+* *Pixel-Vixen* "Headings, navigation and others":http://www.pixel-vixen.com/
+* *Nymphont* "headings, post titles and navigation":http://www.nymfont.com/
