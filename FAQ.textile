@@ -6,7 +6,7 @@
 # "My font file is quite large. Can I run the generator offline?":#wiki-faq-6
 # "I get this error in IE: “Attribute only valid on v:image”, or sometimes simply “Failed”":#wiki-faq-7
 # "Cufón doesn't work in Internet Explorer 9 Beta!":#wiki-faq-8
-# "My Cufónized text is completely hidden in Intenet Explorer 8":#wiki-faq-9
+# "My Cufónized text is completely hidden in Internet Explorer 8":#wiki-faq-9
 # "I have dropdowns/submenus. Sometimes the hover color seems to "stick" when I leave a submenu.":#wiki-faq-10
 # "Cufón doesn't work in Firefox, but works in other browsers":#wiki-faq-11
 
@@ -141,7 +141,7 @@ Alternatively you can force IE9 to behave like IE8 (or 7):
 <pre><code><meta http-equiv="X-UA-Compatible" content="IE=7" />
 </code></pre>
 
-h2(#faq-9). #9) My Cufónized text is completely hidden in Intenet Explorer 8
+h2(#faq-9). #9) My Cufónized text is completely hidden in Internet Explorer 8
 
 h3. Cause
 
