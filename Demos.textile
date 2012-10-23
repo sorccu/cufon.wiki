@@ -24,7 +24,6 @@ This page lists sites using cufón and also some user-submitted examples. Feel f
 * *Cufón speed test* "BKWLD does a test of cufón speed":http://bkwld.com/blog/2009/06/cufon-speed-test/
 * *Cute Bingo* "using cufón for navigation":http://www.cutebingo.co.uk/ by "Sydney Web Design":http://www.searchmatters.com.au
 * *Custom Food Equipment* "using cufón for titles":http://www.cfe-llc.com
-* *David Y*'s "example demonstrating  some of the basic functionality":http://www.squaresphere.co.uk/cufon_test/
 * *Design Experience Project* "cufon used in header and navigation by pisake cho":http://www.designexperienceproject.com
 * *de Wageningse Methode* "using cufón for nav and headings":http://www.wageningse-methode.nl
 * *Eclipse Ski* "using Cufón for all headings":http://www.eclipseski.co.uk/ by "Web Design Brighton":http://www.bozboz.co.uk
