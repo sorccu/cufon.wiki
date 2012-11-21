@@ -1,6 +1,6 @@
 h2. External style sheets
 
-laks You should load all external style sheets _before_ the Cufón JavaScript files, like this:
+You should load all external style sheets _before_ the Cufón JavaScript files, like this:
 
 <pre>
 <code><link rel="stylesheet" type="text/css" href="style.css" />
