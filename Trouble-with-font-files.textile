@@ -16,7 +16,7 @@ __Note: some PostScript font files contain bitmap versions of the font. There's 
 
 h3. If you're on Windows
 
-You're screwed.
+You're screwed. The only way is to use a virtual machine emulating Mac OS or a Unix and follow the steps described for those systems.
 
 h3. If you're on Linux/Unix/BSD
 
